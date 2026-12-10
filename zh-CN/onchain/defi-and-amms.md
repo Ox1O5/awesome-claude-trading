@@ -44,6 +44,15 @@ DeFi 中的借贷利率和永续合约资金费率，是加密版的利率套息
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%86%99%20Python%20%E6%A8%A1%E6%8B%9F%E4%B8%80%E4%B8%AA%E6%81%92%E5%AE%9A%E4%B9%98%E7%A7%AF%20AMM%20%E6%B5%81%E5%8A%A8%E6%80%A7%E5%A4%B4%E5%AF%B8%E5%9C%A8%E9%9A%8F%E6%9C%BA%E4%BB%B7%E6%A0%BC%E8%B7%AF%E5%BE%84%E4%B8%8A%E7%9A%84%E8%A1%A8%E7%8E%B0%EF%BC%9A%E8%B7%9F%E8%B8%AA%E6%B1%A0%E5%AD%90%E5%82%A8%E5%A4%87%E3%80%81%E6%8C%89%E6%A8%A1%E6%8B%9F%E6%88%90%E4%BA%A4%E9%87%8F%E6%AF%8F%E7%AC%94%200.3%25%20%E8%B5%9A%E5%8F%96%E7%9A%84%E6%89%8B%E7%BB%AD%E8%B4%B9%E3%80%81%E7%9B%B8%E5%AF%B9%E6%8C%81%E6%9C%89%E7%9A%84%E6%97%A0%E5%B8%B8%E6%8D%9F%E5%A4%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%87%80%E7%9B%88%E4%BA%8F%E3%80%82%E7%84%B6%E5%90%8E%E8%A7%A3%E9%87%8A%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E6%8F%90%E4%BE%9B%E6%B5%81%E5%8A%A8%E6%80%A7%E6%98%AF%E8%B5%9A%E9%92%B1%E7%9A%84%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E5%83%8F%E5%8D%96%E6%9C%9F%E6%9D%83%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+写 Python 模拟一个恒定乘积 AMM 流动性头寸在随机价格路径上的表现：跟踪池子储备、按模拟成交量每笔 0.3% 赚取的手续费、相对持有的无常损失，以及净盈亏。然后解释什么时候提供流动性是赚钱的，以及它为什么像卖期权。请用简体中文回答。
+```
+
+</details>
+
 🧰 quants.md 上的 [defillama-skills](https://quants.md/skills/defillama-skills/)（TVL、收益率、费用）· [DexPaprika MCP](https://quants.md/mcps/dexpaprika-mcp/)（池子与 DEX 交易）
 
 > [!TIP]

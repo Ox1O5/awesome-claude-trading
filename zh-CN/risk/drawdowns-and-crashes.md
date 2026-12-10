@@ -49,6 +49,15 @@ hft.md 的指南 **[顶级基金如何熬过崩盘](https://hft.md/crash/)** 把
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%AF%B9%E6%88%91%E7%9A%84%E7%BB%84%E5%90%88%E5%81%9A%E5%8E%8B%E5%8A%9B%E6%B5%8B%E8%AF%95%E3%80%82%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E6%8C%81%E4%BB%93%EF%BC%88%E4%BB%A3%E7%A0%81%E3%80%81%E6%9D%83%E9%87%8D%E3%80%81%E5%A4%9A%2F%E7%A9%BA%EF%BC%89%E3%80%82%E5%AF%B9%E4%BB%A5%E4%B8%8B%E6%AF%8F%E4%B8%AA%E5%8E%86%E5%8F%B2%E6%83%85%E6%99%AF%EF%BC%8C%E7%94%A8%E5%90%88%E7%90%86%E7%9A%84%E4%BB%A3%E7%90%86%E6%B3%A2%E5%8A%A8%E4%BC%B0%E7%AE%97%E7%9B%88%E4%BA%8F%EF%BC%9A1987%20%E5%B9%B4%2010%20%E6%9C%88%E3%80%812007%20%E5%B9%B4%208%20%E6%9C%88%E9%87%8F%E5%8C%96%E5%9C%B0%E9%9C%87%E3%80%812008%20%E5%B9%B4%209%E2%80%9310%20%E6%9C%88%E3%80%812018%20%E5%B9%B4%202%20%E6%9C%88%E6%B3%A2%E5%8A%A8%E7%8E%87%E6%9C%AB%E6%97%A5%E3%80%812020%20%E5%B9%B4%203%20%E6%9C%88%E6%96%B0%E5%86%A0%E3%80%812022%20%E5%B9%B4%E5%88%A9%E7%8E%87%E5%86%B2%E5%87%BB%E3%80%82%E7%BB%99%E5%87%BA%E4%B8%80%E5%BC%A0%E8%A1%A8%E3%80%81%E6%9C%80%E5%B7%AE%E6%83%85%E6%99%AF%EF%BC%8C%E4%BB%A5%E5%8F%8A%203%20%E4%B8%AA%E8%83%BD%E9%99%8D%E4%BD%8E%E6%9C%80%E5%A4%A7%E4%BA%8F%E6%8D%9F%E7%9A%84%E5%85%B7%E4%BD%93%E8%B0%83%E6%95%B4%E3%80%82%E7%AD%89%E6%88%91%E7%B2%98%E8%B4%B4%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+对我的组合做压力测试。我会粘贴持仓（代码、权重、多/空）。对以下每个历史情景，用合理的代理波动估算盈亏：1987 年 10 月、2007 年 8 月量化地震、2008 年 9–10 月、2018 年 2 月波动率末日、2020 年 3 月新冠、2022 年利率冲击。给出一张表、最差情景，以及 3 个能降低最大亏损的具体调整。等我粘贴。请用简体中文回答。
+```
+
+</details>
+
 🧰 Claude Code：[/risk-report](https://quants.md/commands/risk-report/) 对持仓或回测运行暴露、集中度、VaR、回撤和压力测试。
 
 > [!TIP]

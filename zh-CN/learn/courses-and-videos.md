@@ -35,6 +35,15 @@ Jane Street 免费发布了大量内容：概率与市场指南、Figgie 交易�
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%20MIT%20OCW%2018.S096%E3%80%81hft.md%20%E8%AF%BE%E7%A8%8B%E3%80%81%E3%80%8A%E7%BB%9F%E8%AE%A1%E5%AD%A6%E4%B9%A0%E5%AF%BC%E8%AE%BA%E3%80%8B%E5%92%8C%20Kaggle%20%E5%B8%82%E5%9C%BA%E7%AB%9E%E8%B5%9B%EF%BC%8C%E4%B8%BA%E6%88%91%E8%AE%BE%E8%AE%A1%E4%B8%80%E4%B8%AA%E6%88%90%E4%B8%BA%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98%E7%9A%84%2012%20%E5%91%A8%E5%85%8D%E8%B4%B9%E8%87%AA%E5%AD%A6%E8%AF%BE%E7%A8%8B%E3%80%82%E7%BB%99%E5%87%BA%E6%AF%8F%E5%91%A8%E7%9B%AE%E6%A0%87%E3%80%81%E5%AD%A6%E6%97%B6%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%AF%8F%203%20%E5%91%A8%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用 MIT OCW 18.S096、hft.md 课程、《统计学习导论》和 Kaggle 市场竞赛，为我设计一个成为量化研究员的 12 周免费自学课程。给出每周目标、学时，以及每 3 周一个项目。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

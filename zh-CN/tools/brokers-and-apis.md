@@ -38,6 +38,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E4%BD%8F%E5%9C%A8%20%5B%E5%9B%BD%E5%AE%B6%5D%EF%BC%8C%E6%83%B3%E7%94%A8%20%5B%E8%A7%84%E6%A8%A1%5D%20%E7%9A%84%E8%B4%A6%E6%88%B7%E7%B3%BB%E7%BB%9F%E5%8C%96%E5%9C%B0%E4%BA%A4%E6%98%93%20%5B%E5%B8%82%E5%9C%BA%5D%E3%80%82%E4%BB%8E%20API%20%E8%B4%A8%E9%87%8F%E3%80%81%E6%A8%A1%E6%8B%9F%E4%BA%A4%E6%98%93%E3%80%81%E6%88%90%E6%9C%AC%E3%80%81%E7%9B%91%E7%AE%A1%E5%92%8C%20Claude%2FMCP%20%E9%9B%86%E6%88%90%E5%87%A0%E4%B8%AA%E6%96%B9%E9%9D%A2%E6%AF%94%E8%BE%83%E5%90%88%E9%80%82%E7%9A%84%E5%88%B8%E5%95%86%EF%BC%8C%E5%B9%B6%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E4%BB%8E%E6%A8%A1%E6%8B%9F%E7%9B%98%E5%BC%80%E5%A7%8B%E7%9A%84%E6%96%B9%E6%A1%88%E3%80%82%E6%8F%90%E9%86%92%E6%88%91%E5%88%B0%E5%AE%98%E7%BD%91%E6%A0%B8%E5%AE%9E%E6%9C%80%E6%96%B0%E7%9A%84%E8%B4%B9%E7%94%A8%E5%92%8C%E5%8F%AF%E7%94%A8%E6%80%A7%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我住在 [国家]，想用 [规模] 的账户系统化地交易 [市场]。从 API 质量、模拟交易、成本、监管和 Claude/MCP 集成几个方面比较合适的券商，并推荐一个从模拟盘开始的方案。提醒我到官网核实最新的费用和可用性。请用简体中文回答。
+```
+
+</details>
+
 全部 24 个平台及其 MCP 服务器和技能：**[quants.md/brokers](https://quants.md/brokers/)**
 
 > [!TIP]

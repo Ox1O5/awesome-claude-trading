@@ -15,10 +15,29 @@
 - [ ] **第 1 天**：阅读[第 0 阶段](README.md#第-0-阶段--入门第-1-天)。用一段话写下你为什么想学这个。
 - [ ] **第 2 天**：hft.md 上的[贝叶斯定理](https://hft.md/learn/bayes/)。做一下 [hft.md 首页](https://hft.md)上的「猜一猜」谜题。
 - [ ] **第 3 天**：[期望值](https://hft.md/learn/expectation/)。[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%BB%99%E6%88%91%205%20%E9%81%93%E5%B8%A6%E4%BA%A4%E6%98%93%E5%91%B3%E9%81%93%E3%80%81%E5%8C%85%E5%90%AB%E6%88%90%E6%9C%AC%E7%9A%84%E6%9C%9F%E6%9C%9B%E5%80%BC%E9%A2%98%E7%9B%AE%EF%BC%8C%E4%B8%80%E6%AC%A1%E4%B8%80%E9%81%93%EF%BC%8C%E6%AF%8F%E6%AC%A1%E7%AD%89%E6%88%91%E5%9B%9E%E7%AD%94%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+  <details>
+  <summary>📋 复制提示词</summary>
+
+  ```text
+  给我 5 道带交易味道、包含成本的期望值题目，一次一道，每次等我回答。请用简体中文回答。
+  ```
+
+  </details>
+
 - [ ] **第 4 天**：[方差](https://hft.md/learn/variance/)以及[为什么波动率随 √t 增长](https://hft.md/formulas/time-series/volatility-scaling/)。
 - [ ] **第 5 天**：[分布](https://hft.md/learn/distributions/)。阅读[厚尾](../foundations/probability.md#分布与厚尾)。
 - [ ] **第 6 天**：[相关性](https://hft.md/learn/correlation/)。阅读[分散化](https://hft.md/formulas/risk/diversification/)。
 - [ ] **第 7 天**：复习。[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%2010%20%E9%81%93%E6%B7%B7%E5%90%88%E9%A2%98%E8%80%83%E6%88%91%EF%BC%9A%E8%B4%9D%E5%8F%B6%E6%96%AF%E3%80%81%E6%9C%9F%E6%9C%9B%E5%80%BC%E3%80%81%E6%96%B9%E5%B7%AE%E3%80%81%E5%88%86%E5%B8%83%E5%92%8C%E4%BA%A4%E6%98%93%E4%B8%AD%E7%9A%84%E7%9B%B8%E5%85%B3%E6%80%A7%E3%80%82%E4%B8%80%E6%AC%A1%E4%B8%80%E9%81%93%E5%B9%B6%E8%AE%A1%E5%88%86%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+  <details>
+  <summary>📋 复制提示词</summary>
+
+  ```text
+  用 10 道混合题考我：贝叶斯、期望值、方差、分布和交易中的相关性。一次一道并计分。请用简体中文回答。
+  ```
+
+  </details>
 
 ## 第 2 周 · 统计与 Python
 
@@ -50,6 +69,16 @@
 - [ ] **第 27 天**：[配置 Claude Code](../claude/getting-started.md)。在 Claude Code 中打开本仓库，试试 `/learn`。
 - [ ] **第 28 天**：[工作流：想法 → 规格 → 回测](../claude/workflows.md)。为你自己的想法写规格。
 - [ ] **第 29 天**：用样本外数据回测你的想法。请审核员把关：[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%89%AE%E6%BC%94%E4%B8%80%E4%BD%8D%E4%B8%8D%E7%95%99%E6%83%85%E9%9D%A2%E7%9A%84%E9%87%8F%E5%8C%96%E5%AE%A1%E6%A0%B8%E5%91%98%E3%80%82%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E5%9B%9E%E6%B5%8B%E4%BB%A3%E7%A0%81%E5%92%8C%E7%BB%93%E6%9E%9C%EF%BC%9B%E7%BB%99%E5%87%BA%E9%80%9A%E8%BF%87%2F%E4%BF%AE%E6%94%B9%2F%E5%90%A6%E5%86%B3%E5%8F%8A%E7%90%86%E7%94%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%A6%81%E5%81%9A%E7%9A%84%203%20%E9%A1%B9%E6%A3%80%E9%AA%8C%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+  <details>
+  <summary>📋 复制提示词</summary>
+
+  ```text
+  扮演一位不留情面的量化审核员。我会粘贴回测代码和结果；给出通过/修改/否决及理由，以及接下来要做的 3 项检验。请用简体中文回答。
+  ```
+
+  </details>
+
 - [ ] **第 30 天**：写下你的模拟交易规则：每日最大亏损、退出标准、什么能证明你错了。🎉
 
 **完成了？**在 𝕏 上发布你第 30 天的回测图，并标记 **[@RitOnchain](https://x.com/RitOnchain)**。好作品我会转发。

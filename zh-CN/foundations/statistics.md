@@ -42,6 +42,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E7%9A%84%E7%AD%96%E7%95%A5%E5%9C%A8%206%20%E5%B9%B4%E6%97%A5%E5%BA%A6%E6%95%B0%E6%8D%AE%E4%B8%8A%E7%9A%84%E5%B9%B4%E5%8C%96%E5%A4%8F%E6%99%AE%E6%98%AF%200.8%E3%80%82%E8%AE%A1%E7%AE%97%E5%AE%83%E7%9A%84%E8%BF%91%E4%BC%BC%20t%20%E7%BB%9F%E8%AE%A1%E9%87%8F%E3%80%81%E5%A4%8F%E6%99%AE%E7%9A%84%2095%25%20%E7%BD%AE%E4%BF%A1%E5%8C%BA%E9%97%B4%EF%BC%8C%E5%B9%B6%E8%A7%A3%E9%87%8A%E6%88%91%E6%98%AF%E5%90%A6%E5%BA%94%E8%AF%A5%E7%9B%B8%E4%BF%A1%E5%AE%83%E3%80%82%E5%86%8D%E8%A7%A3%E9%87%8A%E5%A6%82%E6%9E%9C%E6%88%91%E5%9C%A8%E9%80%89%E4%B8%AD%E5%AE%83%E4%B9%8B%E5%89%8D%E6%B5%8B%E8%AF%95%E4%BA%86%2050%20%E4%B8%AA%E5%8F%98%E4%BD%93%EF%BC%8C%E7%AD%94%E6%A1%88%E4%BC%9A%E5%A6%82%E4%BD%95%E5%8F%98%E5%8C%96%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我的策略在 6 年日度数据上的年化夏普是 0.8。计算它的近似 t 统计量、夏普的 95% 置信区间，并解释我是否应该相信它。再解释如果我在选中它之前测试了 50 个变体，答案会如何变化。请用简体中文回答。
+```
+
+</details>
+
 ---
 
 ## 多重检验（无声的杀手）
@@ -71,6 +80,15 @@ y = α + β·x + ε
 📘 [第 10 课 · 回归](https://hft.md/learn/regression/) · [OLS 斜率](https://hft.md/formulas/regression/ols-slope/) · [R²](https://hft.md/formulas/regression/r-squared/) · [第 13 课 · 计量经济学](https://hft.md/learn/econometrics/)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%86%99%20Python%EF%BC%8C%E7%94%A8%20statsmodels%20%E6%8A%8A%E6%88%91%E7%9A%84%E7%AD%96%E7%95%A5%E6%97%A5%E6%94%B6%E7%9B%8A%E5%AF%B9%E6%A0%87%E6%99%AE%20500%EF%BC%88SPY%EF%BC%89%E6%94%B6%E7%9B%8A%E5%81%9A%E5%9B%9E%E5%BD%92%EF%BC%8C%E6%8A%A5%E5%91%8A%E9%98%BF%E5%B0%94%E6%B3%95%EF%BC%88%E5%B9%B4%E5%8C%96%EF%BC%89%E3%80%81%E8%B4%9D%E5%A1%94%E3%80%81%E5%AE%83%E4%BB%AC%E7%9A%84%20t%20%E7%BB%9F%E8%AE%A1%E9%87%8F%E5%92%8C%20R%C2%B2%EF%BC%8C%E5%B9%B6%E7%94%A8%E9%80%9A%E4%BF%97%E8%AF%AD%E8%A8%80%E8%A7%A3%E9%87%8A%E8%BF%99%E4%B8%AA%E7%AD%96%E7%95%A5%E6%98%AF%E6%9C%89%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%98%BF%E5%B0%94%E6%B3%95%EF%BC%8C%E8%BF%98%E6%98%AF%E5%8F%AA%E6%98%AF%E5%8A%A0%E4%BA%86%E6%9D%A0%E6%9D%86%E7%9A%84%E5%B8%82%E5%9C%BA%E6%9A%B4%E9%9C%B2%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+写 Python，用 statsmodels 把我的策略日收益对标普 500（SPY）收益做回归，报告阿尔法（年化）、贝塔、它们的 t 统计量和 R²，并用通俗语言解释这个策略是有真正的阿尔法，还是只是加了杠杆的市场暴露。请用简体中文回答。
+```
+
+</details>
 
 ---
 

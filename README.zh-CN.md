@@ -55,6 +55,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E5%88%9A%E5%8F%91%E7%8E%B0%20GitHub%20%E4%BB%93%E5%BA%93%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%20%E3%80%82%E8%AF%B7%E9%98%85%E8%AF%BB%E5%AE%83%E7%9A%84%20README%20%E5%92%8C%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%EF%BC%8C%E7%84%B6%E5%90%8E%E4%B8%80%E6%AC%A1%E9%97%AE%E6%88%91%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E5%85%B1%204%20%E4%B8%AA%EF%BC%88%E6%88%91%E7%9A%84%E6%95%B0%E5%AD%A6%E6%B0%B4%E5%B9%B3%E3%80%81%E7%BC%96%E7%A8%8B%E6%B0%B4%E5%B9%B3%E3%80%81%E5%85%B3%E6%B3%A8%E7%9A%84%E5%B8%82%E5%9C%BA%E3%80%81%E6%AF%8F%E5%91%A8%E5%8F%AF%E7%94%A8%E6%97%B6%E9%97%B4%EF%BC%89%E3%80%82%E6%A0%B9%E6%8D%AE%E6%88%91%E7%9A%84%E5%9B%9E%E7%AD%94%EF%BC%8C%E4%B8%BA%E6%88%91%E5%88%B6%E5%AE%9A%E4%B8%80%E4%BB%BD%E6%8C%89%E5%91%A8%E5%88%92%E5%88%86%E7%9A%84%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92%EF%BC%8C%E5%B9%B6%E9%93%BE%E6%8E%A5%E5%88%B0%E4%BB%93%E5%BA%93%E4%B8%AD%E7%9A%84%E5%85%B7%E4%BD%93%E9%A1%B5%E9%9D%A2%E5%92%8C%20hft.md%20%E8%AF%BE%E7%A8%8B%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我刚发现 GitHub 仓库 https://github.com/RitOnchain/awesome-claude-trading 。请阅读它的 README 和学习路线，然后一次问我一个问题，共 4 个（我的数学水平、编程水平、关注的市场、每周可用时间）。根据我的回答，为我制定一份按周划分的个性化学习计划，并链接到仓库中的具体页面和 hft.md 课程。请用简体中文回答。
+```
+
+</details>
+
 ---
 
 ## 🧭 从这里开始：选择你的路径
@@ -69,6 +78,15 @@
 | 🪙 **加密 / 链上原住民** | [链上量化](zh-CN/onchain/README.md) | [加密策略](zh-CN/strategies/crypto/README.md) |
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E8%AF%B7%E9%98%85%E8%AF%BB%20README.zh-CN.md%20%E5%92%8C%20zh-CN%2Flearning-map%2FREADME.md%E3%80%82%E7%84%B6%E5%90%8E%E8%BF%90%E8%A1%8C%20python%20code%2Fstrategies%2Ftime_series_momentum.py%20--synthetic%EF%BC%8C%E4%BD%9C%E4%B8%BA%E6%88%91%E7%9A%84%E9%87%8F%E5%8C%96%E5%AF%BC%E5%B8%88%EF%BC%8C%E9%80%90%E8%A1%8C%E8%AE%B2%E8%A7%A3%E4%BB%A3%E7%A0%81%E7%9A%84%E4%BD%9C%E7%94%A8%E3%80%82%E8%AE%B2%E8%A7%A3%E8%A6%81%E7%AE%80%E7%9F%AD%EF%BC%8C%E6%AF%8F%E4%B8%80%E6%AD%A5%E4%B9%8B%E5%90%8E%E9%97%AE%E6%88%91%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+请阅读 README.zh-CN.md 和 zh-CN/learning-map/README.md。然后运行 python code/strategies/time_series_momentum.py --synthetic，作为我的量化导师，逐行讲解代码的作用。讲解要简短，每一步之后问我一个问题。请用简体中文回答。
+```
+
+</details>
 
 <sub>☝️ 在 Claude Code 中打开整个仓库并附带导师提示词。Claude 可以阅读每一页、运行每一个脚本。</sub>
 

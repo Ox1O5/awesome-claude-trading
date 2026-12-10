@@ -25,6 +25,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%89%AE%E6%BC%94%E4%B8%80%E5%AE%B6%E9%87%8F%E5%8C%96%E5%9F%BA%E9%87%91%E7%9A%84%E9%A3%8E%E6%8E%A7%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%8C%E5%AE%A1%E6%9F%A5%E4%B8%80%E4%BD%8D%E6%96%B0%E4%BA%BA%E7%9A%84%E5%9B%9E%E6%B5%8B%E3%80%82%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E4%BB%A3%E7%A0%81%E5%92%8C%E7%BB%93%E6%9E%9C%E3%80%82%E6%A3%80%E6%9F%A5%EF%BC%9A%E6%9C%AA%E6%9D%A5%E5%87%BD%E6%95%B0%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E3%80%81%E4%B8%8D%E7%8E%B0%E5%AE%9E%E7%9A%84%E6%88%90%E4%BA%A4%E3%80%81%E7%BC%BA%E5%A4%B1%E6%88%96%E8%BF%87%E4%BD%8E%E7%9A%84%E6%88%90%E6%9C%AC%E3%80%81%E6%95%B0%E6%8D%AE%E7%AA%A5%E6%8E%A2%EF%BC%88%E8%AF%95%E4%BA%86%E5%A4%9A%E5%B0%91%E4%B8%AA%E5%8F%98%E4%BD%93%EF%BC%9F%EF%BC%89%E3%80%81%E6%A0%B7%E6%9C%AC%E8%BF%87%E7%9F%AD%E3%80%81%E5%AF%B9%E5%B8%82%E5%9C%BA%E4%BD%93%E5%88%B6%E7%9A%84%E4%BE%9D%E8%B5%96%E4%BB%A5%E5%8F%8A%E5%AE%B9%E9%87%8F%E3%80%82%E7%BB%99%E5%87%BA%E7%BB%93%E8%AE%BA%EF%BC%88%E9%80%9A%E8%BF%87%20%2F%20%E4%BF%AE%E6%94%B9%20%2F%20%E5%90%A6%E5%86%B3%EF%BC%89%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%8E%A5%E4%B8%8B%E6%9D%A5%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%203%20%E9%A1%B9%E6%A3%80%E9%AA%8C%E3%80%82%E7%AD%89%E6%88%91%E7%B2%98%E8%B4%B4%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+扮演一家量化基金的风控负责人，审查一位新人的回测。我会粘贴代码和结果。检查：未来函数、幸存者偏差、不现实的成交、缺失或过低的成本、数据窥探（试了多少个变体？）、样本过短、对市场体制的依赖以及容量。给出结论（通过 / 修改 / 否决），以及接下来最重要的 3 项检验。等我粘贴。请用简体中文回答。
+```
+
+</details>
+
 更喜欢在 Claude Code 里自动完成？quants.md 有现成的组件：
 
 - [honest-backtest skill](https://quants.md/skills/honest-backtest/)：适用于任何库中任何回测的规则

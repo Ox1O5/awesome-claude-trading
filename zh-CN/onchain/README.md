@@ -41,6 +41,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%98%AF%E4%B8%80%E5%90%8D%E6%83%B3%E8%A6%81%E7%B3%BB%E7%BB%9F%E5%8C%96%E7%9A%84%E5%8A%A0%E5%AF%86%E4%BA%A4%E6%98%93%E8%80%85%E3%80%82%E7%BB%99%E6%88%91%E4%B8%80%E4%B8%AA%204%20%E5%91%A8%E7%9A%84%E5%8A%A0%E5%AF%86%E9%87%8F%E5%8C%96%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92%EF%BC%9A%E7%AC%AC%201%20%E5%91%A8%E6%95%B0%E6%8D%AE%E4%B8%8E%E6%94%B6%E7%9B%8A%EF%BC%8C%E7%AC%AC%202%20%E5%91%A8%E8%B6%8B%E5%8A%BF%E4%B8%8E%E6%B3%A2%E5%8A%A8%E7%8E%87%E4%BB%93%E4%BD%8D%EF%BC%8C%E7%AC%AC%203%20%E5%91%A8%E8%B5%84%E9%87%91%E8%B4%B9%E7%8E%87%E4%B8%8E%E5%9F%BA%E5%B7%AE%E4%BA%A4%E6%98%93%EF%BC%8C%E7%AC%AC%204%20%E5%91%A8%E9%A3%8E%E9%99%A9%E4%B8%8E%E4%BA%A4%E6%98%93%E6%89%80%E5%AE%89%E5%85%A8%E3%80%82%E6%AF%8F%E5%91%A8%E5%88%97%E5%87%BA%E6%A6%82%E5%BF%B5%E3%80%81%E4%B8%80%E4%B8%AA%E4%BD%BF%E7%94%A8%20ccxt%20%E6%88%96%E5%85%8D%E8%B4%B9%E6%95%B0%E6%8D%AE%E7%9A%84%20Python%20%E5%B0%8F%E9%A1%B9%E7%9B%AE%EF%BC%8C%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%B8%AA%E8%A6%81%E9%81%BF%E5%85%8D%E7%9A%84%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我是一名想要系统化的加密交易者。给我一个 4 周的加密量化学习计划：第 1 周数据与收益，第 2 周趋势与波动率仓位，第 3 周资金费率与基差交易，第 4 周风险与交易所安全。每周列出概念、一个使用 ccxt 或免费数据的 Python 小项目，以及一个要避免的常见错误。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

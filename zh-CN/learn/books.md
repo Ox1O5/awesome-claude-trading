@@ -66,6 +66,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E5%9C%A8%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E6%96%B9%E9%9D%A2%E6%98%AF%20%5B%E5%85%A5%E9%97%A8%20%2F%20%E4%B8%AD%E7%BA%A7%20%2F%20%E9%AB%98%E7%BA%A7%5D%20%E6%B0%B4%E5%B9%B3%EF%BC%8C%E7%94%A8%20%5B%E8%AF%AD%E8%A8%80%5D%20%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E6%9C%80%E5%85%B3%E5%BF%83%20%5B%E5%B8%82%E5%9C%BA%5D%E3%80%82%E4%BB%8E%E7%BB%8F%E5%85%B8%E7%9A%84%E9%87%8F%E5%8C%96%E5%92%8C%E4%BA%A4%E6%98%93%E4%B9%A6%E7%B1%8D%E4%B8%AD%EF%BC%8C%E6%8C%89%E9%A1%BA%E5%BA%8F%E6%8E%A8%E8%8D%90%E6%AD%A3%E5%A5%BD%203%20%E6%9C%AC%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%AF%A5%E8%AF%BB%E7%9A%84%E4%B9%A6%EF%BC%8C%E8%AF%B4%E6%98%8E%E6%AF%8F%E6%9C%AC%E8%AF%A5%E5%AD%A6%E5%88%B0%E4%BB%80%E4%B9%88%EF%BC%8C%E5%B9%B6%E4%B8%BA%E6%AF%8F%E6%9C%AC%E4%B9%A6%E7%BB%99%E4%B8%80%E4%B8%AA%E5%BA%94%E7%94%A8%E7%BB%83%E4%B9%A0%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我在量化交易方面是 [入门 / 中级 / 高级] 水平，用 [语言] 写代码，最关心 [市场]。从经典的量化和交易书籍中，按顺序推荐正好 3 本接下来该读的书，说明每本该学到什么，并为每本书给一个应用练习。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

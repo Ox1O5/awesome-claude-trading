@@ -71,6 +71,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%83%B3%E9%9B%B6%E9%A2%84%E7%AE%97%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%94%A8%E4%BA%8E%E5%9B%9E%E6%B5%8B%E7%BE%8E%E8%82%A1%E7%AD%96%E7%95%A5%E7%9A%84%E5%B9%B2%E5%87%80%E6%97%A5%E5%BA%A6%E6%95%B0%E6%8D%AE%E9%9B%86%E3%80%82%E5%B8%A6%E6%88%91%E4%BA%86%E8%A7%A3%E6%9C%80%E5%A5%BD%E7%9A%84%E5%85%8D%E8%B4%B9%E6%9D%A5%E6%BA%90%EF%BC%8C%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E3%80%81%E6%8B%86%E8%82%A1%E3%80%81%E5%88%86%E7%BA%A2%E5%92%8C%E9%80%80%E5%B8%82%EF%BC%8C%E5%A6%82%E4%BD%95%E5%AD%98%E5%82%A8%EF%BC%88parquet%20%2B%20DuckDB%EF%BC%89%EF%BC%8C%E5%B9%B6%E7%BB%99%E6%88%91%E4%B8%8B%E8%BD%BD%E3%80%81%E6%A0%A1%E9%AA%8C%E5%92%8C%E7%BC%93%E5%AD%98%E6%95%B0%E6%8D%AE%E7%9A%84%20Python%20%E4%BB%A3%E7%A0%81%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我想零预算构建一个用于回测美股策略的干净日度数据集。带我了解最好的免费来源，如何处理幸存者偏差、拆股、分红和退市，如何存储（parquet + DuckDB），并给我下载、校验和缓存数据的 Python 代码。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

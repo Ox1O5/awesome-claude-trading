@@ -145,6 +145,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E5%9C%A8%E9%80%89%E6%8B%A9%20Python%20%E5%9B%9E%E6%B5%8B%E6%A1%86%E6%9E%B6%E3%80%82%E8%AF%B7%E4%BB%8E%E5%AD%A6%E4%B9%A0%E6%9B%B2%E7%BA%BF%E3%80%81%E9%80%9F%E5%BA%A6%E3%80%81%E5%A4%9A%E8%B5%84%E4%BA%A7%E6%94%AF%E6%8C%81%E3%80%81%E9%80%9A%E5%BE%80%E5%AE%9E%E7%9B%98%E7%9A%84%E8%B7%AF%E5%BE%84%E3%80%81%E7%BB%B4%E6%8A%A4%E7%8A%B6%E6%80%81%E5%92%8C%E6%9C%80%E4%BD%B3%E7%94%A8%E9%80%94%E5%87%A0%E4%B8%AA%E6%96%B9%E9%9D%A2%EF%BC%8C%E6%AF%94%E8%BE%83%20backtesting.py%E3%80%81vectorbt%E3%80%81bt%E3%80%81Backtrader%E3%80%81Zipline-reloaded%E3%80%81LEAN%20%E5%92%8C%20NautilusTrader%E3%80%82%E5%88%86%E5%88%AB%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E6%96%B0%E6%89%8B%E7%9A%84%E3%80%81%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E5%9B%A0%E5%AD%90%E7%A0%94%E7%A9%B6%E7%9A%84%E3%80%81%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E5%8A%A0%E5%AF%86%E5%AE%9E%E7%9B%98%E7%9A%84%E3%80%82%E6%B3%A8%E6%84%8F%E7%BB%B4%E6%8A%A4%E7%8A%B6%E6%80%81%E5%8F%AF%E8%83%BD%E5%B7%B2%E7%BB%8F%E5%8F%98%E5%8C%96%EF%BC%8C%E5%B9%B6%E5%91%8A%E8%AF%89%E6%88%91%E5%A6%82%E4%BD%95%E6%A3%80%E6%9F%A5%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我在选择 Python 回测框架。请从学习曲线、速度、多资产支持、通往实盘的路径、维护状态和最佳用途几个方面，比较 backtesting.py、vectorbt、bt、Backtrader、Zipline-reloaded、LEAN 和 NautilusTrader。分别推荐一个适合新手的、一个适合因子研究的、一个适合加密实盘的。注意维护状态可能已经变化，并告诉我如何检查。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

@@ -97,6 +97,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E8%BF%99%E9%87%8C%E6%9C%89%2012%20%E4%B8%AA%E5%9B%9E%E6%B5%8B%E9%99%B7%E9%98%B1%EF%BC%9A%E6%9C%AA%E6%9D%A5%E5%87%BD%E6%95%B0%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E3%80%81%E7%BC%BA%E5%A4%B1%E6%88%90%E6%9C%AC%E3%80%81%E4%B8%8D%E7%8E%B0%E5%AE%9E%E7%9A%84%E6%88%90%E4%BA%A4%E3%80%81%E6%95%B0%E6%8D%AE%E7%AA%A5%E6%8E%A2%E3%80%81%E8%BF%87%E6%8B%9F%E5%90%88%E3%80%81%E6%B2%A1%E6%9C%89%E6%A0%B7%E6%9C%AC%E5%A4%96%E6%A3%80%E9%AA%8C%E3%80%81%E6%A0%B7%E6%9C%AC%E8%BF%87%E7%9F%AD%E3%80%81%E5%9D%8F%E6%95%B0%E6%8D%AE%E3%80%81%E5%BF%BD%E8%A7%86%E9%A3%8E%E9%99%A9%E3%80%81%E9%9A%90%E8%97%8F%E6%9D%A0%E6%9D%86%E3%80%81%E5%81%87%E8%AE%BE%E8%BF%87%E5%8E%BB%E4%BC%9A%E9%87%8D%E6%BC%94%E3%80%82%E4%B8%BA%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%86%99%E4%B8%80%E4%B8%AA%E5%8F%AF%E4%BB%A5%E5%8A%A0%E5%85%A5%20pandas%20%E5%9B%9E%E6%B5%8B%E7%9A%84%203%20%E8%A1%8C%20Python%20%E6%A3%80%E6%9F%A5%E6%88%96%E6%B5%8B%E8%AF%95%E6%9D%A5%E5%8F%91%E7%8E%B0%E5%AE%83%E3%80%82%E8%A6%81%E5%AE%9E%E7%94%A8%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+这里有 12 个回测陷阱：未来函数、幸存者偏差、缺失成本、不现实的成交、数据窥探、过拟合、没有样本外检验、样本过短、坏数据、忽视风险、隐藏杠杆、假设过去会重演。为每一个写一个可以加入 pandas 回测的 3 行 Python 检查或测试来发现它。要实用。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

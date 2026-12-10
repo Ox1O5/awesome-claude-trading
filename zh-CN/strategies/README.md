@@ -55,6 +55,131 @@
 | [PCA 统计套利](equities/pca-statistical-arbitrage.md) | 对冲掉市场的隐藏因子，交易剩下的部分。 | 🔴 高级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fequities%2Fpca-statistical-arbitrage.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8CPCA%20%E7%BB%9F%E8%AE%A1%E5%A5%97%E5%88%A9%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [空头头寸信号](equities/short-interest.md) | 被大量做空的股票往往跑输；很少被做空的表现不错。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fequities%2Fshort-interest.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E7%A9%BA%E5%A4%B4%E5%A4%B4%E5%AF%B8%E4%BF%A1%E5%8F%B7%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 
+<details>
+<summary>📋 复制本表提示词（20 条）</summary>
+
+**横截面动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/cross-sectional-momentum.md ，用简单的语言和一个数字例子教我「横截面动量」策略，然后考考我。请用简体中文回答。
+```
+
+**短期反转**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/short-term-reversal.md ，用简单的语言和一个数字例子教我「短期反转」策略，然后考考我。请用简体中文回答。
+```
+
+**价值（账面市值比）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/value-book-to-market.md ，用简单的语言和一个数字例子教我「价值（账面市值比）」策略，然后考考我。请用简体中文回答。
+```
+
+**规模（小盘股溢价）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/size-small-caps.md ，用简单的语言和一个数字例子教我「规模（小盘股溢价）」策略，然后考考我。请用简体中文回答。
+```
+
+**低波动异象**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/low-volatility.md ，用简单的语言和一个数字例子教我「低波动异象」策略，然后考考我。请用简体中文回答。
+```
+
+**押注低贝塔（BAB）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/betting-against-beta.md ，用简单的语言和一个数字例子教我「押注低贝塔（BAB）」策略，然后考考我。请用简体中文回答。
+```
+
+**质量 / 毛利率**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/quality-profitability.md ，用简单的语言和一个数字例子教我「质量 / 毛利率」策略，然后考考我。请用简体中文回答。
+```
+
+**Piotroski F 分数**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/piotroski-f-score.md ，用简单的语言和一个数字例子教我「Piotroski F 分数」策略，然后考考我。请用简体中文回答。
+```
+
+**应计异象**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/accrual-anomaly.md ，用简单的语言和一个数字例子教我「应计异象」策略，然后考考我。请用简体中文回答。
+```
+
+**资产增长效应**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/asset-growth.md ，用简单的语言和一个数字例子教我「资产增长效应」策略，然后考考我。请用简体中文回答。
+```
+
+**52 周新高动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/52-week-high.md ，用简单的语言和一个数字例子教我「52 周新高动量」策略，然后考考我。请用简体中文回答。
+```
+
+**财报公布后漂移（PEAD）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/post-earnings-drift.md ，用简单的语言和一个数字例子教我「财报公布后漂移（PEAD）」策略，然后考考我。请用简体中文回答。
+```
+
+**财报公告溢价**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/earnings-announcement-premium.md ，用简单的语言和一个数字例子教我「财报公告溢价」策略，然后考考我。请用简体中文回答。
+```
+
+**残差动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/residual-momentum.md ，用简单的语言和一个数字例子教我「残差动量」策略，然后考考我。请用简体中文回答。
+```
+
+**行业 / 板块动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/industry-momentum.md ，用简单的语言和一个数字例子教我「行业 / 板块动量」策略，然后考考我。请用简体中文回答。
+```
+
+**月末效应**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/turn-of-the-month.md ，用简单的语言和一个数字例子教我「月末效应」策略，然后考考我。请用简体中文回答。
+```
+
+**隔夜收益与日内收益**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/overnight-vs-intraday.md ，用简单的语言和一个数字例子教我「隔夜收益与日内收益」策略，然后考考我。请用简体中文回答。
+```
+
+**配对交易**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/pairs-trading.md ，用简单的语言和一个数字例子教我「配对交易」策略，然后考考我。请用简体中文回答。
+```
+
+**PCA 统计套利**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/pca-statistical-arbitrage.md ，用简单的语言和一个数字例子教我「PCA 统计套利」策略，然后考考我。请用简体中文回答。
+```
+
+**空头头寸信号**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/equities/short-interest.md ，用简单的语言和一个数字例子教我「空头头寸信号」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
+
 ## [🌍 多资产](multi-asset/README.md)
 
 | 策略 | 一句话 | 难度 | 代码 | 用 Claude 学习 |
@@ -67,6 +192,53 @@
 | [波动率管理组合](multi-asset/volatility-targeting.md) | 市场疯狂时少冒险，平静时多冒险。 | 🟢 入门 | ✅ | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmulti-asset%2Fvolatility-targeting.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E6%B3%A2%E5%8A%A8%E7%8E%87%E7%AE%A1%E7%90%86%E7%BB%84%E5%90%88%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [万圣节效应（「五月卖出」）](multi-asset/halloween-sell-in-may.md) | 股票的大部分收益出现在 11 月到 4 月。 | 🟢 入门 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmulti-asset%2Fhalloween-sell-in-may.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E4%B8%87%E5%9C%A3%E8%8A%82%E6%95%88%E5%BA%94%EF%BC%88%E3%80%8C%E4%BA%94%E6%9C%88%E5%8D%96%E5%87%BA%E3%80%8D%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 
+<details>
+<summary>📋 复制本表提示词（7 条）</summary>
+
+**时间序列动量（趋势跟踪）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/time-series-momentum.md ，用简单的语言和一个数字例子教我「时间序列动量（趋势跟踪）」策略，然后考考我。请用简体中文回答。
+```
+
+**趋势过滤资产配置（10 个月均线）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/trend-filter-asset-allocation.md ，用简单的语言和一个数字例子教我「趋势过滤资产配置（10 个月均线）」策略，然后考考我。请用简体中文回答。
+```
+
+**双动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/dual-momentum.md ，用简单的语言和一个数字例子教我「双动量」策略，然后考考我。请用简体中文回答。
+```
+
+**价值 + 动量无处不在**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/value-and-momentum-everywhere.md ，用简单的语言和一个数字例子教我「价值 + 动量无处不在」策略，然后考考我。请用简体中文回答。
+```
+
+**风险平价**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/risk-parity.md ，用简单的语言和一个数字例子教我「风险平价」策略，然后考考我。请用简体中文回答。
+```
+
+**波动率管理组合**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/volatility-targeting.md ，用简单的语言和一个数字例子教我「波动率管理组合」策略，然后考考我。请用简体中文回答。
+```
+
+**万圣节效应（「五月卖出」）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/multi-asset/halloween-sell-in-may.md ，用简单的语言和一个数字例子教我「万圣节效应（「五月卖出」）」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
+
 ## [🛢️ 大宗商品](commodities/README.md)
 
 | 策略 | 一句话 | 难度 | 代码 | 用 Claude 学习 |
@@ -74,6 +246,29 @@
 | [商品套息（期限结构）](commodities/commodity-term-structure.md) | 买入现货升水（backwardation）的商品，做空期货升水（contango）的商品。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcommodities%2Fcommodity-term-structure.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E5%95%86%E5%93%81%E5%A5%97%E6%81%AF%EF%BC%88%E6%9C%9F%E9%99%90%E7%BB%93%E6%9E%84%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [商品动量](commodities/commodity-momentum.md) | 一直在涨的商品往往还会再涨一段时间。 | 🟢 入门 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcommodities%2Fcommodity-momentum.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E5%95%86%E5%93%81%E5%8A%A8%E9%87%8F%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [商品偏度](commodities/commodity-skewness.md) | 做空像彩票一样的商品，买入负偏度的商品。 | 🔴 高级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcommodities%2Fcommodity-skewness.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E5%95%86%E5%93%81%E5%81%8F%E5%BA%A6%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
+
+<details>
+<summary>📋 复制本表提示词（3 条）</summary>
+
+**商品套息（期限结构）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/commodities/commodity-term-structure.md ，用简单的语言和一个数字例子教我「商品套息（期限结构）」策略，然后考考我。请用简体中文回答。
+```
+
+**商品动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/commodities/commodity-momentum.md ，用简单的语言和一个数字例子教我「商品动量」策略，然后考考我。请用简体中文回答。
+```
+
+**商品偏度**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/commodities/commodity-skewness.md ，用简单的语言和一个数字例子教我「商品偏度」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
 
 ## [💱 外汇](currencies/README.md)
 
@@ -84,6 +279,35 @@
 | [货币动量](currencies/currency-momentum.md) | 一直在升值的货币往往会继续升值。 | 🟢 入门 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcurrencies%2Fcurrency-momentum.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E8%B4%A7%E5%B8%81%E5%8A%A8%E9%87%8F%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [货币价值（PPP）](currencies/currency-value.md) | 买入相对公允价值便宜的货币，卖出昂贵的货币。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcurrencies%2Fcurrency-value.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E8%B4%A7%E5%B8%81%E4%BB%B7%E5%80%BC%EF%BC%88PPP%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 
+<details>
+<summary>📋 复制本表提示词（4 条）</summary>
+
+**外汇套息交易**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/currencies/fx-carry.md ，用简单的语言和一个数字例子教我「外汇套息交易」策略，然后考考我。请用简体中文回答。
+```
+
+**美元套息**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/currencies/dollar-carry.md ，用简单的语言和一个数字例子教我「美元套息」策略，然后考考我。请用简体中文回答。
+```
+
+**货币动量**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/currencies/currency-momentum.md ，用简单的语言和一个数字例子教我「货币动量」策略，然后考考我。请用简体中文回答。
+```
+
+**货币价值（PPP）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/currencies/currency-value.md ，用简单的语言和一个数字例子教我「货币价值（PPP）」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
+
 ## [🎢 期权与波动率](options-volatility/README.md)
 
 | 策略 | 一句话 | 难度 | 代码 | 用 Claude 学习 |
@@ -91,6 +315,29 @@
 | [波动率风险溢价（卖出看跌期权）](options-volatility/volatility-risk-premium.md) | 期权的定价通常预期了比实际更大的波动；卖方赚取差额。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Foptions-volatility%2Fvolatility-risk-premium.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E6%B3%A2%E5%8A%A8%E7%8E%87%E9%A3%8E%E9%99%A9%E6%BA%A2%E4%BB%B7%EF%BC%88%E5%8D%96%E5%87%BA%E7%9C%8B%E8%B7%8C%E6%9C%9F%E6%9D%83%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [VIX 期货基差](options-volatility/vix-futures-basis.md) | 交易 VIX 期货与现货 VIX 之间的差距。 | 🔴 高级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Foptions-volatility%2Fvix-futures-basis.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8CVIX%20%E6%9C%9F%E8%B4%A7%E5%9F%BA%E5%B7%AE%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [离散度交易](options-volatility/dispersion-trading.md) | 卖出指数波动率，买入个股波动率：押注相关性。 | 🔴 高级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Foptions-volatility%2Fdispersion-trading.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E7%A6%BB%E6%95%A3%E5%BA%A6%E4%BA%A4%E6%98%93%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
+
+<details>
+<summary>📋 复制本表提示词（3 条）</summary>
+
+**波动率风险溢价（卖出看跌期权）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/options-volatility/volatility-risk-premium.md ，用简单的语言和一个数字例子教我「波动率风险溢价（卖出看跌期权）」策略，然后考考我。请用简体中文回答。
+```
+
+**VIX 期货基差**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/options-volatility/vix-futures-basis.md ，用简单的语言和一个数字例子教我「VIX 期货基差」策略，然后考考我。请用简体中文回答。
+```
+
+**离散度交易**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/options-volatility/dispersion-trading.md ，用简单的语言和一个数字例子教我「离散度交易」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
 
 ## [🪙 加密货币](crypto/README.md)
 
@@ -100,6 +347,29 @@
 | [加密因子（规模、动量）](crypto/crypto-cross-sectional-factors.md) | 在加密货币的横截面中，小币和近期赢家获得了溢价。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcrypto%2Fcrypto-cross-sectional-factors.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E5%8A%A0%E5%AF%86%E5%9B%A0%E5%AD%90%EF%BC%88%E8%A7%84%E6%A8%A1%E3%80%81%E5%8A%A8%E9%87%8F%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [资金费率套息 / 期现基差](crypto/funding-rate-basis.md) | 持有现货，做空永续合约，赚取资金费率。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fcrypto%2Ffunding-rate-basis.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E8%B5%84%E9%87%91%E8%B4%B9%E7%8E%87%E5%A5%97%E6%81%AF%20%2F%20%E6%9C%9F%E7%8E%B0%E5%9F%BA%E5%B7%AE%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 
+<details>
+<summary>📋 复制本表提示词（3 条）</summary>
+
+**加密货币趋势跟踪**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/crypto/crypto-trend-following.md ，用简单的语言和一个数字例子教我「加密货币趋势跟踪」策略，然后考考我。请用简体中文回答。
+```
+
+**加密因子（规模、动量）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/crypto/crypto-cross-sectional-factors.md ，用简单的语言和一个数字例子教我「加密因子（规模、动量）」策略，然后考考我。请用简体中文回答。
+```
+
+**资金费率套息 / 期现基差**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/crypto/funding-rate-basis.md ，用简单的语言和一个数字例子教我「资金费率套息 / 期现基差」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
+
 ## [⚡ 市场微观结构与高频](market-microstructure/README.md)
 
 | 策略 | 一句话 | 难度 | 代码 | 用 Claude 学习 |
@@ -108,6 +378,35 @@
 | [订单流 / 订单簿失衡](market-microstructure/order-book-imbalance.md) | 盘口买方压力更大，往往预示价格上涨。 | 🔴 高级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Forder-book-imbalance.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E8%AE%A2%E5%8D%95%E6%B5%81%20%2F%20%E8%AE%A2%E5%8D%95%E7%B0%BF%E5%A4%B1%E8%A1%A1%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [最优执行（VWAP / 执行落差）](market-microstructure/optimal-execution.md) | 如何买入大额仓位而不把价格推向对自己不利的方向。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E6%9C%80%E4%BC%98%E6%89%A7%E8%A1%8C%EF%BC%88VWAP%20%2F%20%E6%89%A7%E8%A1%8C%E8%90%BD%E5%B7%AE%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | [预测市场错误定价](market-microstructure/prediction-market-mispricing.md) | 价格就是概率：当你的概率更准时交易。 | 🟡 中级 | — | [Ask Claude](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Fprediction-market-mispricing.md%20%EF%BC%8C%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%E6%95%99%E6%88%91%E3%80%8C%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E9%94%99%E8%AF%AF%E5%AE%9A%E4%BB%B7%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%8C%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
+
+<details>
+<summary>📋 复制本表提示词（4 条）</summary>
+
+**做市（Avellaneda–Stoikov）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/market-making.md ，用简单的语言和一个数字例子教我「做市（Avellaneda–Stoikov）」策略，然后考考我。请用简体中文回答。
+```
+
+**订单流 / 订单簿失衡**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/order-book-imbalance.md ，用简单的语言和一个数字例子教我「订单流 / 订单簿失衡」策略，然后考考我。请用简体中文回答。
+```
+
+**最优执行（VWAP / 执行落差）**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md ，用简单的语言和一个数字例子教我「最优执行（VWAP / 执行落差）」策略，然后考考我。请用简体中文回答。
+```
+
+**预测市场错误定价**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/prediction-market-mispricing.md ，用简单的语言和一个数字例子教我「预测市场错误定价」策略，然后考考我。请用简体中文回答。
+```
+
+</details>
 
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  

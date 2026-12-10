@@ -40,6 +40,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%B8%AE%E6%88%91%E8%AF%9A%E5%AE%9E%E5%9C%B0%E6%A3%80%E9%AA%8C%E4%B8%80%E4%B8%AA%E9%93%BE%E4%B8%8A%E4%BF%A1%E5%8F%B7%EF%BC%9A%E3%80%8C%E5%A4%A7%E9%87%8F%E7%A8%B3%E5%AE%9A%E5%B8%81%E6%B5%81%E5%85%A5%E4%BA%A4%E6%98%93%E6%89%80%E9%A2%84%E7%A4%BA%E7%9D%80%E6%9C%AA%E6%9D%A5%207%20%E5%A4%A9%20BTC%20%E6%94%B6%E7%9B%8A%E6%9B%B4%E9%AB%98%E3%80%8D%E3%80%82%E5%86%99%E5%87%BA%E7%A0%94%E7%A9%B6%E8%AE%A1%E5%88%92%EF%BC%88%E6%95%B0%E6%8D%AE%E6%9D%A5%E6%BA%90%E3%80%81%E5%A6%82%E4%BD%95%E9%81%BF%E5%85%8D%E9%92%B1%E5%8C%85%E6%A0%87%E7%AD%BE%E4%B8%AD%E7%9A%84%E6%9C%AA%E6%9D%A5%E5%87%BD%E6%95%B0%E3%80%81%E7%B2%BE%E7%A1%AE%E7%9A%84%E4%BF%A1%E5%8F%B7%E3%80%81%E6%A3%80%E9%AA%8C%E6%96%B9%E6%B3%95%E3%80%81%E5%9F%BA%E7%BA%BF%EF%BC%8C%E4%BB%A5%E5%8F%8A%E4%BB%80%E4%B9%88%E7%BB%93%E6%9E%9C%E4%BC%9A%E5%90%A6%E5%AE%9A%E5%AE%83%EF%BC%89%EF%BC%8C%E7%84%B6%E5%90%8E%E7%BB%99%E5%87%BA%20Python%20%E9%AA%A8%E6%9E%B6%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+帮我诚实地检验一个链上信号：「大量稳定币流入交易所预示着未来 7 天 BTC 收益更高」。写出研究计划（数据来源、如何避免钱包标签中的未来函数、精确的信号、检验方法、基线，以及什么结果会否定它），然后给出 Python 骨架。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

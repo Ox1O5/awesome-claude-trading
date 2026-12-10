@@ -20,6 +20,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%83%B3%E5%AD%A6%E4%B9%A0%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E6%89%80%E9%9C%80%E7%9A%84%E6%95%B0%E5%AD%A6%E3%80%82%E8%AF%B7%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E5%9C%B0%E9%97%AE%E6%88%91%205%20%E4%B8%AA%E8%AF%8A%E6%96%AD%E9%97%AE%E9%A2%98%EF%BC%8C%E6%B6%B5%E7%9B%96%E4%BB%A3%E6%95%B0%E3%80%81%E6%A6%82%E7%8E%87%E3%80%81%E7%BB%9F%E8%AE%A1%E3%80%81%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%92%8C%E5%BE%AE%E7%A7%AF%E5%88%86%E3%80%82%E6%A0%B9%E6%8D%AE%E6%88%91%E7%9A%84%E5%9B%9E%E7%AD%94%EF%BC%8C%E5%87%86%E7%A1%AE%E5%91%8A%E8%AF%89%E6%88%91%E5%93%AA%E4%BA%9B%E4%B8%BB%E9%A2%98%E5%8F%AF%E4%BB%A5%E8%B7%B3%E8%BF%87%E3%80%81%E5%93%AA%E4%BA%9B%E5%BF%85%E9%A1%BB%E5%85%88%E5%AD%A6%EF%BC%8C%E5%B9%B6%E7%BB%99%E5%87%BA%E4%B8%80%E4%B8%AA%203%20%E5%91%A8%E8%AE%A1%E5%88%92%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我想学习量化交易所需的数学。请一次一个地问我 5 个诊断问题，涵盖代数、概率、统计、线性代数和微积分。根据我的回答，准确告诉我哪些主题可以跳过、哪些必须先学，并给出一个 3 周计划。请用简体中文回答。
+```
+
+</details>
+
 ## 速查表
 
 | 概念 | 公式 | 一句话含义 |

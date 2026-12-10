@@ -123,6 +123,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E8%AF%8D%E6%B1%87%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E6%8C%91%2010%20%E4%B8%AA%E6%9C%AF%E8%AF%AD%EF%BC%88%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87%E3%80%81%E5%9B%9E%E6%92%A4%E3%80%81%E9%98%BF%E5%B0%94%E6%B3%95%E3%80%81%E8%B4%9D%E5%A1%94%E3%80%81%E6%9C%9F%E8%B4%A7%E5%8D%87%E6%B0%B4%E3%80%81%E8%B5%84%E9%87%91%E8%B4%B9%E7%8E%87%E3%80%81%E5%89%8D%E8%A7%86%E5%81%8F%E5%B7%AE%E3%80%81%E5%87%AF%E5%88%A9%E5%85%AC%E5%BC%8F%E3%80%81%E9%9A%90%E5%90%AB%E6%B3%A2%E5%8A%A8%E7%8E%87%E3%80%81%E6%8D%A2%E6%89%8B%E7%8E%87%EF%BC%89%EF%BC%8C%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E8%AE%A9%E6%88%91%E7%94%A8%E8%87%AA%E5%B7%B1%E7%9A%84%E8%AF%9D%E5%AE%9A%E4%B9%89%EF%BC%8C%E7%84%B6%E5%90%8E%E7%BA%A0%E6%AD%A3%E5%B9%B6%E5%AE%8C%E5%96%84%E6%88%91%E7%9A%84%E5%AE%9A%E4%B9%89%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用量化交易词汇考考我。挑 10 个术语（夏普比率、回撤、阿尔法、贝塔、期货升水、资金费率、前视偏差、凯利公式、隐含波动率、换手率），一次一个让我用自己的话定义，然后纠正并完善我的定义。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

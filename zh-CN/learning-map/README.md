@@ -48,6 +48,15 @@ flowchart TD
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%98%AF%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E7%9A%84%E5%AE%8C%E5%85%A8%E6%96%B0%E6%89%8B%E3%80%82%E8%AF%B7%E7%94%A8%E4%B8%8D%E8%B6%85%E8%BF%87%20600%20%E5%AD%97%E8%A7%A3%E9%87%8A%EF%BC%9A%E4%BB%80%E4%B9%88%E6%98%AF%E7%B3%BB%E7%BB%9F%E5%8C%96%E4%BA%A4%E6%98%93%EF%BC%8C%E4%BB%80%E4%B9%88%E6%98%AF%E3%80%8C%E4%BC%98%E5%8A%BF%E3%80%8D%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E6%95%B0%E6%95%A3%E6%88%B7%E4%BA%8F%E9%92%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E9%82%A3%E4%BA%9B%E5%9D%9A%E6%8C%81%E5%BE%97%E5%A4%9F%E4%B9%85%E3%80%81%E6%9C%80%E7%BB%88%E5%8F%98%E5%BC%BA%E7%9A%84%E4%BA%BA%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%205%20%E4%B8%AA%E4%B9%A0%E6%83%AF%E3%80%82%E7%94%A8%E9%80%9A%E4%BF%97%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%AF%94%E5%96%BB%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我是量化交易的完全新手。请用不超过 600 字解释：什么是系统化交易，什么是「优势」，为什么大多数散户亏钱，以及那些坚持得够久、最终变强的人最重要的 5 个习惯。用通俗语言和一个比喻。请用简体中文回答。
+```
+
+</details>
+
 ✅ **检查点：**你能用两句话解释，为什么一个回测年化 40% 的策略，实盘大概率不会年化 40%。
 
 ---
@@ -71,6 +80,15 @@ flowchart TD
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E8%AF%B7%E5%81%9A%E6%88%91%E7%9A%84%E4%BA%A4%E6%98%93%E6%A6%82%E7%8E%87%E5%AF%BC%E5%B8%88%E3%80%82%E7%BB%99%E6%88%91%2010%20%E9%81%93%E7%94%B1%E6%B5%85%E5%85%A5%E6%B7%B1%E7%9A%84%E9%A2%98%EF%BC%9A%E4%BB%8E%E6%8A%9B%E7%A1%AC%E5%B8%81%EF%BC%8C%E5%88%B0%E5%90%AB%E6%88%90%E6%9C%AC%E7%9A%84%E4%BA%A4%E6%98%93%E6%9C%9F%E6%9C%9B%E5%80%BC%EF%BC%8C%E5%86%8D%E5%88%B0%E4%B8%A4%E4%B8%AA%E7%9B%B8%E5%85%B3%E8%B5%84%E4%BA%A7%E7%BB%84%E6%88%90%E7%9A%84%E7%BB%84%E5%90%88%E6%96%B9%E5%B7%AE%E3%80%82%E4%B8%80%E6%AC%A1%E5%87%BA%E4%B8%80%E9%81%93%EF%BC%8C%E7%AD%89%E6%88%91%E5%9B%9E%E7%AD%94%EF%BC%8C%E7%84%B6%E5%90%8E%E8%AE%B2%E8%A7%A3%E7%AD%94%E6%A1%88%E5%92%8C%E8%83%8C%E5%90%8E%E7%9A%84%E4%BA%A4%E6%98%93%E7%9B%B4%E8%A7%89%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+请做我的交易概率导师。给我 10 道由浅入深的题：从抛硬币，到含成本的交易期望值，再到两个相关资产组成的组合方差。一次出一道，等我回答，然后讲解答案和背后的交易直觉。请用简体中文回答。
+```
+
+</details>
+
 ✅ **检查点：**你能计算一个赌注的期望值，解释为什么波动率随 √时间 增长，并说出 t 统计量为 1.0 和 3.0 分别意味着什么。
 
 ---
@@ -85,6 +103,15 @@ flowchart TD
 - 配置 Python：[code/README.md](../code/README.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%86%99%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E6%96%B0%E6%89%8B%E7%9A%84%20Python%20%E8%84%9A%E6%9C%AC%EF%BC%9A%E7%94%A8%20yfinance%20%E5%92%8C%20pandas%20%E4%B8%8B%E8%BD%BD%20SPY%E3%80%81TLT%20%E5%92%8C%20GLD%20%E5%8D%81%E5%B9%B4%E7%9A%84%E6%97%A5%E5%BA%A6%E4%BB%B7%E6%A0%BC%EF%BC%8C%E8%AE%A1%E7%AE%97%E6%AF%8F%E6%97%A5%E7%AE%80%E5%8D%95%E6%94%B6%E7%9B%8A%E5%92%8C%E5%AF%B9%E6%95%B0%E6%94%B6%E7%9B%8A%E3%80%81%E5%B9%B4%E5%8C%96%E6%B3%A2%E5%8A%A8%E7%8E%87%E3%80%81%E7%9B%B8%E5%85%B3%E7%9F%A9%E9%98%B5%E5%92%8C%E5%90%84%E8%87%AA%E7%9A%84%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4%EF%BC%8C%E5%B9%B6%E6%89%93%E5%8D%B0%E6%88%90%E6%95%B4%E6%B4%81%E7%9A%84%E8%A1%A8%E6%A0%BC%E3%80%82%E6%AF%8F%E4%B8%80%E8%A1%8C%E9%83%BD%E5%8A%A0%E6%B3%A8%E9%87%8A%E3%80%82%E7%84%B6%E5%90%8E%E5%88%97%E5%87%BA%E6%88%91%E5%BA%94%E8%AF%A5%E6%B3%A8%E6%84%8F%E7%9A%84%205%20%E4%B8%AA%E6%95%B0%E6%8D%AE%E9%99%B7%E9%98%B1%EF%BC%88%E5%A4%8D%E6%9D%83%E3%80%81%E7%BC%BA%E5%8F%A3%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E2%80%A6%E2%80%A6%EF%BC%89%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+写一个适合新手的 Python 脚本：用 yfinance 和 pandas 下载 SPY、TLT 和 GLD 十年的日度价格，计算每日简单收益和对数收益、年化波动率、相关矩阵和各自的最大回撤，并打印成整洁的表格。每一行都加注释。然后列出我应该注意的 5 个数据陷阱（复权、缺口、幸存者偏差……）。请用简体中文回答。
+```
+
+</details>
 
 ✅ **检查点：**你能下载价格，计算收益、波动率、相关性和回撤，并且知道为什么用未复权价格会毁掉回测。
 
@@ -107,6 +134,15 @@ flowchart TD
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E8%A7%A3%E9%87%8A%E9%A3%8E%E9%99%A9%E6%BA%A2%E4%BB%B7%E5%9E%8B%E7%AD%96%E7%95%A5%EF%BC%88%E4%BD%A0%E5%9B%A0%E6%89%BF%E6%8B%85%E9%A3%8E%E9%99%A9%E8%80%8C%E8%8E%B7%E5%BE%97%E6%8A%A5%E9%85%AC%EF%BC%89%E3%80%81%E8%A1%8C%E4%B8%BA%E5%BC%82%E8%B1%A1%EF%BC%88%E4%BD%A0%E5%88%A9%E7%94%A8%E5%88%AB%E4%BA%BA%E7%9A%84%E9%94%99%E8%AF%AF%EF%BC%89%E5%92%8C%E7%BB%93%E6%9E%84%E6%80%A7%E4%BC%98%E5%8A%BF%EF%BC%88%E4%BD%A0%E5%9B%A0%E6%8F%90%E4%BE%9B%E6%B5%81%E5%8A%A8%E6%80%A7%E7%AD%89%E6%9C%8D%E5%8A%A1%E8%80%8C%E8%8E%B7%E5%BE%97%E6%8A%A5%E9%85%AC%EF%BC%89%E4%B9%8B%E9%97%B4%E7%9A%84%E5%8C%BA%E5%88%AB%E3%80%82%E5%90%84%E7%BB%99%E5%87%BA%203%20%E4%B8%AA%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E4%B8%AD%E7%9A%84%E4%BE%8B%E5%AD%90%EF%BC%8C%E5%B9%B6%E8%AF%B4%E6%98%8E%E4%BB%80%E4%B9%88%E4%BC%9A%E8%AE%A9%E6%AF%8F%E7%A7%8D%E4%BC%98%E5%8A%BF%E6%B6%88%E5%A4%B1%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+解释风险溢价型策略（你因承担风险而获得报酬）、行为异象（你利用别人的错误）和结构性优势（你因提供流动性等服务而获得报酬）之间的区别。各给出 3 个量化交易中的例子，并说明什么会让每种优势消失。请用简体中文回答。
+```
+
+</details>
+
 ✅ **检查点：**对任何一个策略页面，你都能说出交易对手是谁，以及他们为什么愿意亏钱。
 
 ---
@@ -122,6 +158,15 @@ flowchart TD
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E4%B8%80%E4%B8%AA%E5%9B%9E%E6%B5%8B%E7%BB%93%E6%9E%9C%E5%92%8C%E6%88%91%E7%9A%84%E4%BB%A3%E7%A0%81%E3%80%82%E8%AF%B7%E6%89%AE%E6%BC%94%E9%87%8F%E5%8C%96%E5%9F%BA%E9%87%91%E9%87%8C%E4%B8%80%E4%BD%8D%E4%B8%8D%E7%95%99%E6%83%85%E9%9D%A2%E7%9A%84%E5%AE%A1%E6%A0%B8%E5%91%98%EF%BC%8C%E6%A3%80%E6%9F%A5%E6%9C%AA%E6%9D%A5%E5%87%BD%E6%95%B0%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E3%80%81%E4%B8%8D%E7%8E%B0%E5%AE%9E%E7%9A%84%E6%88%90%E4%BA%A4%E3%80%81%E7%BC%BA%E5%A4%B1%E7%9A%84%E6%88%90%E6%9C%AC%E3%80%81%E6%95%B0%E6%8D%AE%E7%AA%A5%E6%8E%A2%E5%92%8C%E6%A0%B7%E6%9C%AC%E8%BF%87%E7%9F%AD%E3%80%82%E7%BB%99%E5%87%BA%E7%BB%93%E8%AE%BA%EF%BC%88%E9%80%9A%E8%BF%87%20%2F%20%E4%BF%AE%E6%94%B9%20%2F%20%E5%90%A6%E5%86%B3%EF%BC%89%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%88%91%E6%8E%A5%E4%B8%8B%E6%9D%A5%E5%BF%85%E9%A1%BB%E5%81%9A%E7%9A%84%203%20%E9%A1%B9%E6%A3%80%E9%AA%8C%E3%80%82%E7%AD%89%E6%88%91%E7%B2%98%E8%B4%B4%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我会粘贴一个回测结果和我的代码。请扮演量化基金里一位不留情面的审核员，检查未来函数、幸存者偏差、不现实的成交、缺失的成本、数据窥探和样本过短。给出结论（通过 / 修改 / 否决），以及我接下来必须做的 3 项检验。等我粘贴。请用简体中文回答。
+```
+
+</details>
+
 ✅ **检查点：**你能列出回测说谎的 8 种方式，而且你自己的回测使用下一根K线成交、计入成本并保留样本外数据。
 
 ---
@@ -135,6 +180,15 @@ flowchart TD
 - 运行：`python code/strategies/volatility_targeting.py --synthetic`
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E7%9A%84%E8%B4%A6%E6%88%B7%E6%9C%89%2010%2C000%20%E7%BE%8E%E5%85%83%E3%80%82%E7%94%A8%E4%B8%80%E4%B8%AA%E8%83%9C%E7%8E%87%2055%25%E3%80%81%E5%B9%B3%E5%9D%87%E7%9B%88%E5%88%A9%201.2R%E3%80%81%E5%B9%B3%E5%9D%87%E4%BA%8F%E6%8D%9F%201R%20%E7%9A%84%E7%AD%96%E7%95%A5%EF%BC%8C%E9%80%9A%E8%BF%87%E5%85%B7%E4%BD%93%E6%95%B0%E5%AD%97%E6%95%99%E6%88%91%E5%9B%BA%E5%AE%9A%E6%AF%94%E4%BE%8B%E4%BB%93%E4%BD%8D%E3%80%81%E5%9F%BA%E4%BA%8E%E6%B3%A2%E5%8A%A8%E7%8E%87%E7%9A%84%E4%BB%93%E4%BD%8D%E5%92%8C%E5%8D%8A%E5%87%AF%E5%88%A9%E3%80%82%E5%B1%95%E7%A4%BA%E6%AF%8F%E7%A7%8D%E6%96%B9%E6%B3%95%E5%87%BA%E7%8E%B0%2030%25%20%E5%9B%9E%E6%92%A4%E7%9A%84%E9%A3%8E%E9%99%A9%EF%BC%8C%E5%B9%B6%E7%BB%99%E6%96%B0%E6%89%8B%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E5%90%88%E7%90%86%E7%9A%84%E9%BB%98%E8%AE%A4%E5%80%BC%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我的账户有 10,000 美元。用一个胜率 55%、平均盈利 1.2R、平均亏损 1R 的策略，通过具体数字教我固定比例仓位、基于波动率的仓位和半凯利。展示每种方法出现 30% 回撤的风险，并给新手推荐一个合理的默认值。请用简体中文回答。
+```
+
+</details>
 
 ✅ **检查点：**下单之前，你就知道自己每笔、每天和总计的最大亏损，并且明白为什么全凯利太激进。
 
@@ -151,6 +205,15 @@ flowchart TD
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E9%98%85%E8%AF%BB%20zh-CN%2Fclaude%2Fworkflows.md%E3%80%82%E7%84%B6%E5%90%8E%E7%94%A8%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%20SPY%E3%80%81TLT%20%E5%92%8C%20GLD%20%E7%9A%84%E7%AE%80%E5%8D%95%E8%B6%8B%E5%8A%BF%E8%B7%9F%E8%B8%AA%E6%83%B3%E6%B3%95%EF%BC%8C%E5%B8%A6%E6%88%91%E8%B5%B0%E5%AE%8C%E5%B7%A5%E4%BD%9C%E6%B5%81%201%EF%BC%88%E4%BB%8E%E6%83%B3%E6%B3%95%E5%88%B0%E8%A7%84%E6%A0%BC%EF%BC%89%E3%80%82%E4%B8%80%E6%AC%A1%E9%97%AE%E6%88%91%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E6%8A%8A%E8%A7%84%E6%A0%BC%E5%86%99%E5%85%A5%20my-strategy-spec.md%EF%BC%8C%E7%84%B6%E5%90%8E%E7%94%A8%20code%2Fqtlib.py%20%E5%9C%A8%E6%96%B0%E6%96%87%E4%BB%B6%E4%B8%AD%E5%AE%9E%E7%8E%B0%E5%B9%B6%E8%BF%90%E8%A1%8C%E5%9B%9E%E6%B5%8B%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+阅读 zh-CN/claude/workflows.md。然后用一个关于 SPY、TLT 和 GLD 的简单趋势跟踪想法，带我走完工作流 1（从想法到规格）。一次问我一个问题，把规格写入 my-strategy-spec.md，然后用 code/qtlib.py 在新文件中实现并运行回测。请用简体中文回答。
+```
+
+</details>
+
 ✅ **检查点：**你已经在 Claude Code 里，把一句话的想法变成了书面规格、一个带样本外检验的回测，以及一份挑剔审核员的评审。
 
 ---
@@ -165,6 +228,15 @@ flowchart TD
 - 保持钩子开启：[paper-only-guard](https://quants.md/hooks/paper-only-guard/)、[max-order-size](https://quants.md/hooks/max-order-size/)、[trade-audit-log](https://quants.md/hooks/trade-audit-log/)。
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E4%B8%BA%E4%B8%80%E4%B8%AA%E7%B3%BB%E7%BB%9F%E5%8C%96%E7%AD%96%E7%95%A5%E5%86%99%E4%B8%80%E4%BB%BD%E4%BB%8E%E6%A8%A1%E6%8B%9F%E7%9B%98%E3%80%8C%E6%AF%95%E4%B8%9A%E3%80%8D%E5%88%B0%E5%AE%9E%E7%9B%98%E7%9A%84%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95%EF%BC%9A%E6%A8%A1%E6%8B%9F%E6%9C%9F%E9%97%B4%E8%A6%81%E8%A1%A1%E9%87%8F%E4%BB%80%E4%B9%88%E3%80%81%E6%9C%80%E5%B0%8F%E6%A0%B7%E6%9C%AC%E9%87%8F%E3%80%81%E4%B8%8E%E5%9B%9E%E6%B5%8B%E7%9A%84%E5%93%AA%E4%BA%9B%E5%B7%AE%E5%BC%82%E5%8F%AF%E4%BB%A5%E6%8E%A5%E5%8F%97%E3%80%81%E7%86%94%E6%96%AD%E8%A7%84%E5%88%99%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%88%91%E8%A2%AB%E5%85%81%E8%AE%B8%E6%8A%8A%E4%BB%93%E4%BD%8D%E7%BF%BB%E5%80%8D%E7%9A%84%E7%A1%AE%E5%88%87%E6%9D%A1%E4%BB%B6%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+为一个系统化策略写一份从模拟盘「毕业」到实盘的检查清单：模拟期间要衡量什么、最小样本量、与回测的哪些差异可以接受、熔断规则，以及我被允许把仓位翻倍的确切条件。请用简体中文回答。
+```
+
+</details>
 
 ✅ **检查点：**在实盘**之前**，你已经写好了退出标准（何时停止这个策略）。
 

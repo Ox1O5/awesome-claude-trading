@@ -34,6 +34,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%AD%A3%E5%9C%A8%E5%AD%A6%E4%B9%A0%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E3%80%82%E8%BF%99%E9%87%8C%E6%9C%89%E4%B8%80%E7%BB%84%E8%82%A1%E7%A5%A8%E7%AD%96%E7%95%A5%EF%BC%9A%E6%A8%AA%E6%88%AA%E9%9D%A2%E5%8A%A8%E9%87%8F%E3%80%81%E7%9F%AD%E6%9C%9F%E5%8F%8D%E8%BD%AC%E3%80%81%E4%BB%B7%E5%80%BC%EF%BC%88%E8%B4%A6%E9%9D%A2%E5%B8%82%E5%80%BC%E6%AF%94%EF%BC%89%E3%80%81%E8%A7%84%E6%A8%A1%EF%BC%88%E5%B0%8F%E7%9B%98%E8%82%A1%E6%BA%A2%E4%BB%B7%EF%BC%89%E3%80%81%E4%BD%8E%E6%B3%A2%E5%8A%A8%E5%BC%82%E8%B1%A1%E3%80%81%E6%8A%BC%E6%B3%A8%E4%BD%8E%E8%B4%9D%E5%A1%94%EF%BC%88BAB%EF%BC%89%E3%80%81%E8%B4%A8%E9%87%8F%20%2F%20%E6%AF%9B%E5%88%A9%E7%8E%87%E3%80%81Piotroski%20F%20%E5%88%86%E6%95%B0%E3%80%81%E5%BA%94%E8%AE%A1%E5%BC%82%E8%B1%A1%E3%80%81%E8%B5%84%E4%BA%A7%E5%A2%9E%E9%95%BF%E6%95%88%E5%BA%94%E3%80%8152%20%E5%91%A8%E6%96%B0%E9%AB%98%E5%8A%A8%E9%87%8F%E3%80%81%E8%B4%A2%E6%8A%A5%E5%85%AC%E5%B8%83%E5%90%8E%E6%BC%82%E7%A7%BB%EF%BC%88PEAD%EF%BC%89%E3%80%81%E8%B4%A2%E6%8A%A5%E5%85%AC%E5%91%8A%E6%BA%A2%E4%BB%B7%E3%80%81%E6%AE%8B%E5%B7%AE%E5%8A%A8%E9%87%8F%E3%80%81%E8%A1%8C%E4%B8%9A%20%2F%20%E6%9D%BF%E5%9D%97%E5%8A%A8%E9%87%8F%E3%80%81%E6%9C%88%E6%9C%AB%E6%95%88%E5%BA%94%E3%80%81%E9%9A%94%E5%A4%9C%E6%94%B6%E7%9B%8A%E4%B8%8E%E6%97%A5%E5%86%85%E6%94%B6%E7%9B%8A%E3%80%81%E9%85%8D%E5%AF%B9%E4%BA%A4%E6%98%93%E3%80%81PCA%20%E7%BB%9F%E8%AE%A1%E5%A5%97%E5%88%A9%E3%80%81%E7%A9%BA%E5%A4%B4%E5%A4%B4%E5%AF%B8%E4%BF%A1%E5%8F%B7%E3%80%82%E7%94%A8%E7%AE%80%E5%8D%95%E7%9A%84%E8%AF%9D%E8%A7%A3%E9%87%8A%E6%AF%8F%E4%B8%AA%E5%B1%9E%E4%BA%8E%E5%93%AA%E4%B8%80%E7%B1%BB%EF%BC%88%E5%8A%A8%E9%87%8F%E3%80%81%E4%BB%B7%E5%80%BC%E3%80%81%E5%A5%97%E6%81%AF%E3%80%81%E9%A3%8E%E9%99%A9%E6%BA%A2%E4%BB%B7%E3%80%81%E5%A5%97%E5%88%A9%E3%80%81%E5%AD%A3%E8%8A%82%E6%80%A7%EF%BC%89%EF%BC%8C%E6%96%B0%E6%89%8B%E5%BA%94%E8%AF%A5%E5%85%88%E5%AD%A6%E5%93%AA%E4%B8%A4%E4%B8%AA%E4%BB%A5%E5%8F%8A%E5%8E%9F%E5%9B%A0%EF%BC%8C%E5%B9%B6%E7%BB%99%E6%88%91%E4%B8%80%E4%B8%AA%E4%B8%A4%E5%91%A8%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我正在学习量化交易。这里有一组股票策略：横截面动量、短期反转、价值（账面市值比）、规模（小盘股溢价）、低波动异象、押注低贝塔（BAB）、质量 / 毛利率、Piotroski F 分数、应计异象、资产增长效应、52 周新高动量、财报公布后漂移（PEAD）、财报公告溢价、残差动量、行业 / 板块动量、月末效应、隔夜收益与日内收益、配对交易、PCA 统计套利、空头头寸信号。用简单的话解释每个属于哪一类（动量、价值、套息、风险溢价、套利、季节性），新手应该先学哪两个以及原因，并给我一个两周学习计划。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

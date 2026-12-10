@@ -27,6 +27,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E4%B8%BA%E4%B8%80%E4%B8%AA%2025%2C000%20%E7%BE%8E%E5%85%83%E8%B4%A6%E6%88%B7%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%8C%96%E4%BA%A4%E6%98%93%E5%86%99%E4%B8%80%E9%A1%B5%E4%B8%AA%E4%BA%BA%E9%A3%8E%E9%99%A9%E8%A7%84%E5%88%99%EF%BC%9A%E6%AF%8F%E7%AC%94%E3%80%81%E6%AF%8F%E5%A4%A9%E3%80%81%E6%AF%8F%E5%91%A8%E7%9A%84%E6%9C%80%E5%A4%A7%E9%A3%8E%E9%99%A9%EF%BC%8C%E6%9C%80%E5%A4%A7%E7%BB%84%E5%90%88%E6%9D%A0%E6%9D%86%EF%BC%8C%E6%9C%80%E5%A4%A7%E5%8D%95%E4%B8%80%E4%BB%93%E4%BD%8D%EF%BC%8C%E6%9C%80%E5%A4%A7%E7%9B%B8%E5%85%B3%E6%9A%B4%E9%9C%B2%EF%BC%8C%E7%86%94%E6%96%AD%E8%A7%84%E5%88%99%E5%92%8C%E5%A4%8D%E7%9B%98%E6%97%B6%E9%97%B4%E8%A1%A8%E3%80%82%E8%A7%A3%E9%87%8A%E6%AF%8F%E4%B8%AA%E6%95%B0%E5%AD%97%E7%9A%84%E7%90%86%E7%94%B1%EF%BC%8C%E5%B9%B6%E4%BF%9D%E6%8C%81%E4%BF%9D%E5%AE%88%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+为一个 25,000 美元账户的系统化交易写一页个人风险规则：每笔、每天、每周的最大风险，最大组合杠杆，最大单一仓位，最大相关暴露，熔断规则和复盘时间表。解释每个数字的理由，并保持保守。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

@@ -87,6 +87,15 @@ Claude Code 的超能力来自 **MCP 服务器**（实时数据和券商连接�
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%83%B3%E4%B8%BA%E4%BA%A4%E6%98%93%E7%A0%94%E7%A9%B6%E9%85%8D%E7%BD%AE%20Claude%20Code%E3%80%82%E6%88%91%E7%9A%84%E5%B8%82%E5%9C%BA%E6%98%AF%20%5B%E7%BE%8E%E8%82%A1%20%2F%20%E5%8D%B0%E5%BA%A6%E8%82%A1%E7%A5%A8%20%2F%20%E5%8A%A0%E5%AF%86%20%2F%20%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%5D%EF%BC%8C%E6%88%91%E6%83%B3%E8%A6%81%20%5B%E5%8F%AA%E5%81%9A%E7%A0%94%E7%A9%B6%20%2F%20%E6%A8%A1%E6%8B%9F%E4%BA%A4%E6%98%93%5D%E3%80%82%E5%8F%82%E8%80%83%20https%3A%2F%2Fquants.md%2Fllms.txt%20%E4%B8%8A%E7%9A%84%E7%9B%AE%E5%BD%95%EF%BC%8C%E6%8E%A8%E8%8D%90%E4%B8%80%E4%B8%AA%E6%9C%80%E5%A4%9A%206%20%E4%B8%AA%E7%BB%84%E4%BB%B6%EF%BC%88MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E3%80%81%E6%8A%80%E8%83%BD%E3%80%81%E6%99%BA%E8%83%BD%E4%BD%93%E3%80%81%E9%92%A9%E5%AD%90%EF%BC%89%E7%9A%84%E6%9C%80%E5%B0%8F%E7%BB%84%E5%90%88%EF%BC%8C%E8%A7%A3%E9%87%8A%E6%AF%8F%E4%B8%AA%E7%9A%84%E4%BD%9C%E7%94%A8%E5%92%8C%E8%B5%84%E9%87%91%E9%A3%8E%E9%99%A9%E6%A0%87%E7%AD%BE%EF%BC%8C%E5%B9%B6%E7%BB%99%E5%87%BA%E5%85%88%E8%A3%85%E6%8A%A4%E6%A0%8F%E7%9A%84%E5%AE%89%E8%A3%85%E9%A1%BA%E5%BA%8F%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我想为交易研究配置 Claude Code。我的市场是 [美股 / 印度股票 / 加密 / 预测市场]，我想要 [只做研究 / 模拟交易]。参考 https://quants.md/llms.txt 上的目录，推荐一个最多 6 个组件（MCP 服务器、技能、智能体、钩子）的最小组合，解释每个的作用和资金风险标签，并给出先装护栏的安装顺序。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

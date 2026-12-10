@@ -49,6 +49,15 @@ Ridge（L2）把系数向零收缩；Lasso（L1）把很多系数直接设为零
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%95%99%E6%88%91%E4%BA%A4%E6%98%93%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%BB%9A%E5%8A%A8%E5%89%8D%E6%8E%A8%E9%AA%8C%E8%AF%81%E5%92%8C%E6%B8%85%E9%99%A4%E5%BC%8F%20K%20%E6%8A%98%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81%E3%80%82%E8%A7%A3%E9%87%8A%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%8F%E6%9C%BA%20K%20%E6%8A%98%E4%BC%9A%E5%9C%A8%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E4%B8%8A%E6%B3%84%E9%9C%B2%E4%BF%A1%E6%81%AF%EF%BC%8C%E7%84%B6%E5%90%8E%E5%86%99%20Python%EF%BC%88scikit-learn%20%2B%20pandas%EF%BC%89%EF%BC%8C%E7%94%A8%205%20%E4%B8%AA%E6%BB%9E%E5%90%8E%E7%89%B9%E5%BE%81%E8%AE%AD%E7%BB%83%E5%B2%AD%E5%9B%9E%E5%BD%92%E9%A2%84%E6%B5%8B%E4%B8%8B%E5%91%A8%E6%94%B6%E7%9B%8A%EF%BC%8C%E5%81%9A%E6%BB%9A%E5%8A%A8%E5%89%8D%E6%8E%A8%E8%AF%84%E4%BC%B0%EF%BC%8C%E5%B9%B6%E6%8A%A5%E5%91%8A%E6%89%A3%E9%99%A4%2010%20%E4%B8%AA%E5%9F%BA%E7%82%B9%E6%88%90%E6%9C%AC%E5%90%8E%E7%9A%84%E6%A0%B7%E6%9C%AC%E5%A4%96%E5%A4%8F%E6%99%AE%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+教我交易机器学习模型的滚动前推验证和清除式 K 折交叉验证。解释为什么随机 K 折会在时间序列上泄露信息，然后写 Python（scikit-learn + pandas），用 5 个滞后特征训练岭回归预测下周收益，做滚动前推评估，并报告扣除 10 个基点成本后的样本外夏普。请用简体中文回答。
+```
+
+</details>
+
 ## 一个靠谱的机器学习研究循环
 
 1. 从一个不用机器学习的**基线**开始（例如简单的动量规则）。

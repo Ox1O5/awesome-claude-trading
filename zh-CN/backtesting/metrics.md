@@ -44,6 +44,15 @@ benchmark (full)                  20.7    6.10  18.90    0.40    1.82   -55.20  
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E4%B8%80%E5%BC%A0%E5%9B%9E%E6%B5%8B%E7%BB%93%E6%9E%9C%E8%A1%A8%EF%BC%8C%E5%8C%85%E6%8B%AC%E5%85%A8%E6%A0%B7%E6%9C%AC%E3%80%8130%25%20%E6%A0%B7%E6%9C%AC%E5%A4%96%E3%80%81%E6%AF%9B%E6%94%B6%E7%9B%8A%E5%92%8C%E5%9F%BA%E5%87%86%E7%9A%84%E5%B9%B4%E5%8C%96%E6%94%B6%E7%9B%8A%E3%80%81%E6%B3%A2%E5%8A%A8%E7%8E%87%E3%80%81%E5%A4%8F%E6%99%AE%E3%80%81t%20%E7%BB%9F%E8%AE%A1%E9%87%8F%E3%80%81%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4%E5%92%8C%E8%83%9C%E7%8E%87%E3%80%82%E5%83%8F%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88%E7%BB%8F%E7%90%86%E4%B8%80%E6%A0%B7%E8%A7%A3%E8%AF%BB%EF%BC%9A%E5%AE%83%E5%AF%B9%E6%88%90%E6%9C%AC%E6%95%8F%E6%84%9F%E5%90%97%EF%BC%9F%E8%BF%87%E6%8B%9F%E5%90%88%E4%BA%86%E5%90%97%EF%BC%9F%E7%BB%9F%E8%AE%A1%E4%B8%8A%E6%9C%89%E6%84%8F%E4%B9%89%E5%90%97%EF%BC%9F%E6%89%9B%E5%BE%97%E4%BD%8F%E5%90%97%EF%BC%9F%E6%AF%94%E5%9F%BA%E5%87%86%E6%9B%B4%E5%A5%BD%E5%90%97%EF%BC%9F%E6%9C%80%E5%90%8E%E7%BB%99%E5%87%BA%E4%B8%80%E5%8F%A5%E8%AF%9D%E7%BB%93%E8%AE%BA%E3%80%82%E7%AD%89%E6%88%91%E7%B2%98%E8%B4%B4%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我会粘贴一张回测结果表，包括全样本、30% 样本外、毛收益和基准的年化收益、波动率、夏普、t 统计量、最大回撤和胜率。像投资组合经理一样解读：它对成本敏感吗？过拟合了吗？统计上有意义吗？扛得住吗？比基准更好吗？最后给出一句话结论。等我粘贴。请用简体中文回答。
+```
+
+</details>
+
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  
 > [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) · 3D 数学讲解见 **[hft.md](https://hft.md)** · Claude Code 工具见 **[quants.md](https://quants.md)**

@@ -42,6 +42,15 @@ quants.md 把每个资源标注为**只读**、**先模拟**或**可实盘交易
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E5%87%86%E5%A4%87%E9%80%9A%E8%BF%87%E4%B8%80%E4%B8%AA%20MCP%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%8A%8A%20Claude%20Code%20%E8%BF%9E%E6%8E%A5%E5%88%B0%E5%88%B8%E5%95%86%E3%80%82%E7%BB%99%E6%88%91%E4%B8%80%E4%BB%BD%E5%AE%89%E5%85%A8%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95%EF%BC%9AAPI%20%E5%AF%86%E9%92%A5%E6%9D%83%E9%99%90%E8%8C%83%E5%9B%B4%E3%80%81%E6%8F%90%E7%8E%B0%E6%9D%83%E9%99%90%E3%80%81IP%20%E7%99%BD%E5%90%8D%E5%8D%95%E3%80%81%E5%AD%90%E8%B4%A6%E6%88%B7%E3%80%81%E6%A8%A1%E6%8B%9F%E4%B8%8E%E5%AE%9E%E7%9B%98%E7%AB%AF%E7%82%B9%E3%80%81%E6%8B%A6%E6%88%AA%E8%AE%A2%E5%8D%95%E7%9A%84%E9%92%A9%E5%AD%90%E3%80%81%E6%97%A5%E5%BF%97%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%BC%80%E5%90%AF%E5%AE%9E%E7%9B%98%E5%89%8D%E8%A6%81%E6%B5%8B%E8%AF%95%E4%BB%80%E4%B9%88%E3%80%82%E7%84%B6%E5%90%8E%E5%88%97%E5%87%BA%20AI%20%E6%99%BA%E8%83%BD%E4%BD%93%E6%9C%80%E5%8F%AF%E8%83%BD%E8%AE%A9%E6%88%91%E4%BA%8F%E9%92%B1%E7%9A%84%205%20%E7%A7%8D%E6%96%B9%E5%BC%8F%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%90%84%E8%87%AA%E5%AF%B9%E5%BA%94%E7%9A%84%E6%8A%A4%E6%A0%8F%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+我准备通过一个 MCP 服务器把 Claude Code 连接到券商。给我一份安全检查清单：API 密钥权限范围、提现权限、IP 白名单、子账户、模拟与实盘端点、拦截订单的钩子、日志，以及开启实盘前要测试什么。然后列出 AI 智能体最可能让我亏钱的 5 种方式，以及各自对应的护栏。请用简体中文回答。
+```
+
+</details>
+
 > [!WARNING]
 > 没有完美的护栏。永远不要把存有你输不起的钱的账户连接到自主智能体上。
 

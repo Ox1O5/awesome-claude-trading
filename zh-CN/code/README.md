@@ -27,6 +27,15 @@ python code/strategies/time_series_momentum.py --synthetic
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E7%94%A8%20--synthetic%20%E8%BF%90%E8%A1%8C%20code%2Fstrategies%20%E4%B8%AD%E7%9A%84%E6%AF%8F%E4%B8%AA%E8%84%9A%E6%9C%AC%EF%BC%8C%E6%8A%8A%E6%AF%8F%E4%B8%AA%E8%84%9A%E6%9C%AC%E7%9A%84%E5%85%A8%E6%A0%B7%E6%9C%AC%E5%87%80%E5%A4%8F%E6%99%AE%E6%AF%94%E7%8E%87%E5%92%8C%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4%E6%B1%87%E6%80%BB%E6%88%90%E4%B8%80%E5%BC%A0%E8%A1%A8%EF%BC%8C%E5%B9%B6%E8%A7%A3%E9%87%8A%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8%E9%9A%8F%E6%9C%BA%E6%95%B0%E6%8D%AE%E4%B8%8A%E7%BB%93%E6%9E%9C%E5%BA%94%E8%AF%A5%E6%8E%A5%E8%BF%91%E4%BA%8E%E9%9B%B6%E3%80%82%E7%84%B6%E5%90%8E%E6%8C%91%E5%87%BA%E5%9C%A8%E9%9A%8F%E6%9C%BA%E6%95%B0%E6%8D%AE%E4%B8%8A%E7%9C%8B%E8%B5%B7%E6%9D%A5%E6%9C%80%E5%A5%BD%E7%9A%84%E9%82%A3%E4%B8%AA%E8%84%9A%E6%9C%AC%EF%BC%8C%E6%A3%80%E6%9F%A5%E8%BF%99%E6%98%AF%20bug%20%E8%BF%98%E6%98%AF%E5%81%B6%E7%84%B6%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用 --synthetic 运行 code/strategies 中的每个脚本，把每个脚本的全样本净夏普比率和最大回撤汇总成一张表，并解释为什么在随机数据上结果应该接近于零。然后挑出在随机数据上看起来最好的那个脚本，检查这是 bug 还是偶然。请用简体中文回答。
+```
+
+</details>
+
 ## 脚本列表
 
 | 脚本 | 策略 | 指南 |

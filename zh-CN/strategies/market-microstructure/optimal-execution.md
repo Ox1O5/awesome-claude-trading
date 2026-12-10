@@ -11,6 +11,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E9%98%85%E8%AF%BB%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20%EF%BC%8C%E5%83%8F%E7%BB%99%E4%B8%80%E4%B8%AA%E8%81%AA%E6%98%8E%E7%9A%84%2015%20%E5%B2%81%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%AF%BE%E4%B8%80%E6%A0%B7%EF%BC%8C%E6%95%99%E6%88%91%E3%80%8C%E6%9C%80%E4%BC%98%E6%89%A7%E8%A1%8C%EF%BC%88VWAP%20%2F%20%E6%89%A7%E8%A1%8C%E8%90%BD%E5%B7%AE%EF%BC%89%E3%80%8D%E8%BF%99%E4%B8%AA%E4%BA%A4%E6%98%93%E7%AD%96%E7%95%A5%E3%80%82%E7%94%A8%E4%B8%80%E4%B8%AA%E5%85%B7%E4%BD%93%E7%9A%84%E6%95%B0%E5%AD%97%E4%BE%8B%E5%AD%90%EF%BC%8C%E8%A7%A3%E9%87%8A%E5%AE%83%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AF%E8%83%BD%E6%9C%89%E6%95%88%E4%BB%A5%E5%8F%8A%E4%BC%9A%E6%80%8E%E6%A0%B7%E5%A4%B1%E6%95%88%EF%BC%8C%E7%84%B6%E5%90%8E%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E5%9C%B0%E9%97%AE%E6%88%91%203%20%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E7%AD%89%E6%88%91%E5%9B%9E%E7%AD%94%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md ，像给一个聪明的 15 岁学生讲课一样，教我「最优执行（VWAP / 执行落差）」这个交易策略。用一个具体的数字例子，解释它为什么可能有效以及会怎样失效，然后一次一个地问我 3 个问题，等我回答。请用简体中文回答。
+```
+
+</details>
+
 | 难度 | 持有周期 | 市场 | 可运行代码 |
 |---|---|---|---|
 | 🟡 中级 | 几分钟到几天 | 任意 | 让 Claude 来写 ↓ |
@@ -45,6 +54,35 @@
 | 写出完整的 Python 回测 | [▶ Ask Claude](https://claude.ai/new?q=%E4%BB%A5%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20%E4%B8%BA%E8%A7%84%E6%A0%BC%EF%BC%8C%E7%94%A8%20pandas%20%E5%92%8C%20yfinance%20%E5%86%99%E4%B8%80%E4%B8%AA%E5%AE%8C%E6%95%B4%E3%80%81%E5%8F%AF%E8%BF%90%E8%A1%8C%E7%9A%84%E3%80%8C%E6%9C%80%E4%BC%98%E6%89%A7%E8%A1%8C%EF%BC%88VWAP%20%2F%20%E6%89%A7%E8%A1%8C%E8%90%BD%E5%B7%AE%EF%BC%89%E3%80%8DPython%20%E5%9B%9E%E6%B5%8B%E3%80%82%E8%A7%84%E5%88%99%EF%BC%9A%E4%BF%A1%E5%8F%B7%E5%8F%AA%E7%94%A8%E8%BF%87%E5%8E%BB%E7%9A%84%E6%95%B0%E6%8D%AE%EF%BC%8C%E4%B8%8B%E4%B8%80%E6%A0%B9K%E7%BA%BF%E6%88%90%E4%BA%A4%EF%BC%8C%E8%AE%A1%E5%85%A5%2010%20%E4%B8%AA%E5%9F%BA%E7%82%B9%E6%88%90%E6%9C%AC%EF%BC%8C%E6%8A%A5%E5%91%8A%E5%85%A8%E6%A0%B7%E6%9C%AC%E5%92%8C%E6%9C%80%E5%90%8E%2030%25%20%E6%A0%B7%E6%9C%AC%E5%A4%96%E7%9A%84%E5%B9%B4%E5%8C%96%E6%94%B6%E7%9B%8A%E3%80%81%E5%A4%8F%E6%99%AE%E3%80%81%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4%E5%92%8C%E6%8D%A2%E6%89%8B%E7%8E%87%E3%80%82%E9%80%90%E6%AE%B5%E8%A7%A3%E9%87%8A%E4%BB%A3%E7%A0%81%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | 像挑剔的基金经理一样拆解它 | [▶ Ask Claude](https://claude.ai/new?q=%E6%89%AE%E6%BC%94%E4%B8%80%E4%BD%8D%E6%8C%91%E5%89%94%E7%9A%84%E9%87%8F%E5%8C%96%E5%AE%A1%E6%A0%B8%E5%91%98%E3%80%82%E9%92%88%E5%AF%B9%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20%E4%B8%AD%E7%9A%84%E3%80%8C%E6%9C%80%E4%BC%98%E6%89%A7%E8%A1%8C%EF%BC%88VWAP%20%2F%20%E6%89%A7%E8%A1%8C%E8%90%BD%E5%B7%AE%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%9A%E5%88%97%E5%87%BA%E5%9B%9E%E6%B5%8B%E7%BB%93%E6%9E%9C%E6%AF%94%E7%8E%B0%E5%AE%9E%E6%9B%B4%E5%A5%BD%E7%9C%8B%E7%9A%84%207%20%E4%B8%AA%E6%9C%80%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0%EF%BC%88%E6%9C%AA%E6%9D%A5%E5%87%BD%E6%95%B0%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E3%80%81%E6%88%90%E6%9C%AC%E3%80%81%E5%AE%B9%E9%87%8F%E3%80%81%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E3%80%81%E5%B8%82%E5%9C%BA%E7%8E%AF%E5%A2%83%E5%8F%98%E5%8C%96%E3%80%81%E6%8B%A5%E6%8C%A4%E4%BA%A4%E6%98%93%EF%BC%89%EF%BC%8C%E5%B9%B6%E4%B8%BA%E6%AF%8F%E4%B8%80%E4%B8%AA%E7%BB%99%E5%87%BA%E5%85%B7%E4%BD%93%E7%9A%84%E6%A3%80%E9%AA%8C%E6%96%B9%E6%B3%95%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
 | 值得测试的研究变体 | [▶ Ask Claude](https://claude.ai/new?q=%E7%BB%99%E6%88%91%E3%80%8C%E6%9C%80%E4%BC%98%E6%89%A7%E8%A1%8C%EF%BC%88VWAP%20%2F%20%E6%89%A7%E8%A1%8C%E8%90%BD%E5%B7%AE%EF%BC%89%E3%80%8D%E7%AD%96%E7%95%A5%EF%BC%88https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fzh-CN%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%EF%BC%89%E7%9A%84%205%20%E4%B8%AA%E5%80%BC%E5%BE%97%E7%A0%94%E7%A9%B6%E7%9A%84%E5%8F%98%E4%BD%93%EF%BC%8C%E6%8C%89%E5%AE%83%E4%BB%AC%E7%A8%B3%E5%81%A5%E8%80%8C%E9%9D%9E%E8%BF%87%E6%8B%9F%E5%90%88%E7%9A%84%E5%8F%AF%E8%83%BD%E6%80%A7%E6%8E%92%E5%BA%8F%EF%BC%8C%E5%B9%B6%E8%AF%B4%E6%98%8E%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E7%BB%93%E6%9E%9C%E4%BC%9A%E8%AE%A9%E6%88%91%E5%90%A6%E5%AE%9A%E6%AF%8F%E4%B8%80%E4%B8%AA%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82) |
+
+<details>
+<summary>📋 复制本表提示词（4 条）</summary>
+
+**通俗讲解 + 小测验**
+
+```text
+阅读 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md ，像给一个聪明的 15 岁学生讲课一样，教我「最优执行（VWAP / 执行落差）」这个交易策略。用一个具体的数字例子，解释它为什么可能有效以及会怎样失效，然后一次一个地问我 3 个问题，等我回答。请用简体中文回答。
+```
+
+**写出完整的 Python 回测**
+
+```text
+以 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md 为规格，用 pandas 和 yfinance 写一个完整、可运行的「最优执行（VWAP / 执行落差）」Python 回测。规则：信号只用过去的数据，下一根K线成交，计入 10 个基点成本，报告全样本和最后 30% 样本外的年化收益、夏普、最大回撤和换手率。逐段解释代码。请用简体中文回答。
+```
+
+**像挑剔的基金经理一样拆解它**
+
+```text
+扮演一位挑剔的量化审核员。针对 https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md 中的「最优执行（VWAP / 执行落差）」策略：列出回测结果比现实更好看的 7 个最可能原因（未来函数、幸存者偏差、成本、容量、数据挖掘、市场环境变化、拥挤交易），并为每一个给出具体的检验方法。请用简体中文回答。
+```
+
+**值得测试的研究变体**
+
+```text
+给我「最优执行（VWAP / 执行落差）」策略（https://github.com/RitOnchain/awesome-claude-trading/blob/main/zh-CN/strategies/market-microstructure/optimal-execution.md）的 5 个值得研究的变体，按它们稳健而非过拟合的可能性排序，并说明什么样的结果会让我否定每一个。请用简体中文回答。
+```
+
+</details>
 
 ## 📘 背后的数学（hft.md 免费交互式 3D）
 

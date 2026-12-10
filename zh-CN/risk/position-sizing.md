@@ -53,6 +53,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%20Python%20%E5%86%99%E4%B8%80%E4%B8%AA%E4%BB%93%E4%BD%8D%E8%AE%A1%E7%AE%97%E5%99%A8%EF%BC%9A%E8%BE%93%E5%85%A5%E6%9D%83%E7%9B%8A%E3%80%81%E9%A3%8E%E9%99%A9%E7%99%BE%E5%88%86%E6%AF%94%E3%80%81%E5%85%A5%E5%9C%BA%E4%BB%B7%E3%80%81%E6%AD%A2%E6%8D%9F%E4%BB%B7%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%8F%AF%E9%80%89%E7%9A%84%20ATR%20%E5%92%8C%E7%9B%AE%E6%A0%87%E6%B3%A2%E5%8A%A8%E7%8E%87%EF%BC%8C%E5%B9%B6%E6%8E%92%E6%89%93%E5%8D%B0%E5%9B%BA%E5%AE%9A%E6%AF%94%E4%BE%8B%E3%80%81ATR%20%E6%AD%A2%E6%8D%9F%E3%80%81%E6%B3%A2%E5%8A%A8%E7%8E%87%E7%9B%AE%E6%A0%87%E5%92%8C%E5%8D%8A%E5%87%AF%E5%88%A9%E5%9B%9B%E7%A7%8D%E6%96%B9%E6%B3%95%E7%9A%84%E4%BB%93%E4%BD%8D%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%AF%8F%E7%A7%8D%E6%96%B9%E6%B3%95%E5%9C%A8%E6%AD%A2%E6%8D%9F%E6%97%B6%E7%9A%84%E7%BE%8E%E5%85%83%E4%BA%8F%E6%8D%9F%E3%80%82%E5%8A%A0%E4%B8%8A%E8%BE%93%E5%85%A5%E6%A0%A1%E9%AA%8C%E5%92%8C%E6%B8%85%E6%99%B0%E7%9A%84%E6%B3%A8%E9%87%8A%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用 Python 写一个仓位计算器：输入权益、风险百分比、入场价、止损价，以及可选的 ATR 和目标波动率，并排打印固定比例、ATR 止损、波动率目标和半凯利四种方法的仓位，以及每种方法在止损时的美元亏损。加上输入校验和清晰的注释。请用简体中文回答。
+```
+
+</details>
+
 🧰 在 Claude Code 中：quants.md 上的 [/position-size command](https://quants.md/commands/position-size/)（固定比例、ATR 和半凯利并排对比）· [position-sizing skill](https://quants.md/skills/position-sizing/)
 
 > [!TIP]

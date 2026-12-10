@@ -44,6 +44,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%20Python%20%E5%B8%AE%E6%88%91%E6%A8%A1%E6%8B%9F%E5%87%AF%E5%88%A9%E5%85%AC%E5%BC%8F%EF%BC%9A%E4%B8%80%E4%B8%AA%E8%83%9C%E7%8E%87%2055%25%E3%80%81%E8%B5%94%E7%8E%87%201%3A1%20%E7%9A%84%E8%B5%8C%E6%B3%A8%EF%BC%8C%E4%B8%8B%E6%B3%A8%201%2C000%20%E6%AC%A1%EF%BC%8C%E6%A8%A1%E6%8B%9F%202%2C000%20%E6%9D%A1%E8%B7%AF%E5%BE%84%EF%BC%8C%E6%AF%94%E8%BE%83%200.25%20%E5%80%8D%E3%80%810.5%20%E5%80%8D%E3%80%811%20%E5%80%8D%E5%92%8C%202%20%E5%80%8D%E5%87%AF%E5%88%A9%E7%9A%84%E4%B8%8B%E6%B3%A8%E6%AF%94%E4%BE%8B%E3%80%82%E7%94%BB%E5%87%BA%E8%B4%A2%E5%AF%8C%E7%9A%84%E4%B8%AD%E4%BD%8D%E6%95%B0%E5%92%8C%E7%AC%AC%205%20%E7%99%BE%E5%88%86%E4%BD%8D%EF%BC%8C%E6%8A%A5%E5%91%8A%E6%AF%8F%E7%A7%8D%E6%AF%94%E4%BE%8B%E5%87%BA%E7%8E%B0%2050%25%20%E5%9B%9E%E6%92%A4%E7%9A%84%E6%A6%82%E7%8E%87%EF%BC%8C%E5%B9%B6%E7%94%A8%E9%80%9A%E4%BF%97%E8%AF%AD%E8%A8%80%E8%A7%A3%E9%87%8A%E7%BB%93%E6%9E%9C%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用 Python 帮我模拟凯利公式：一个胜率 55%、赔率 1:1 的赌注，下注 1,000 次，模拟 2,000 条路径，比较 0.25 倍、0.5 倍、1 倍和 2 倍凯利的下注比例。画出财富的中位数和第 5 百分位，报告每种比例出现 50% 回撤的概率，并用通俗语言解释结果。请用简体中文回答。
+```
+
+</details>
+
 ## 它出现在哪里
 
 - [预测市场](../onchain/prediction-markets.md)中的仓位（根据你的概率优势使用分数凯利）

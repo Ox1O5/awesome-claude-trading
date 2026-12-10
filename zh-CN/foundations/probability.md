@@ -25,6 +25,15 @@ P(A | B) = P(B | A) · P(A) / P(B)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%E3%80%8C%E5%8F%AA%E6%9C%89%205%25%20%E7%9A%84%E6%83%B3%E6%B3%95%E6%9C%89%E7%9C%9F%E5%AE%9E%E4%BC%98%E5%8A%BF%E3%80%8D%E7%9A%84%E7%AD%96%E7%95%A5%E6%A3%80%E9%AA%8C%E4%BE%8B%E5%AD%90%E8%A7%A3%E9%87%8A%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%AE%9A%E7%90%86%E3%80%82%E7%84%B6%E5%90%8E%E4%B8%80%E6%AC%A1%E4%B8%80%E9%81%93%EF%BC%8C%E7%BB%99%E6%88%91%203%20%E9%81%93%E5%85%B3%E4%BA%8E%E4%BA%A4%E6%98%93%E4%B8%AD%E5%9F%BA%E5%87%86%E7%8E%87%E7%9A%84%E7%BB%83%E4%B9%A0%E9%A2%98%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用「只有 5% 的想法有真实优势」的策略检验例子解释贝叶斯定理。然后一次一道，给我 3 道关于交易中基准率的练习题。请用简体中文回答。
+```
+
+</details>
+
 ---
 
 ## 期望值
@@ -63,6 +72,15 @@ Var(X) = E[(X − μ)²]，σ_年化 ≈ σ_日 · √252
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%20Python%20%E4%B8%8B%E8%BD%BD%20SPY%2020%20%E5%B9%B4%E7%9A%84%E6%97%A5%E6%94%B6%E7%9B%8A%EF%BC%8C%E6%8B%9F%E5%90%88%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%EF%BC%8C%E6%AF%94%E8%BE%83%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E9%A2%84%E6%B5%8B%E7%9A%84%E8%B6%85%E8%BF%87%204%20%E4%B8%AA%E6%A0%87%E5%87%86%E5%B7%AE%E7%9A%84%E5%A4%A9%E6%95%B0%E4%B8%8E%E5%AE%9E%E9%99%85%E5%A4%A9%E6%95%B0%E3%80%82%E8%A7%A3%E9%87%8A%E8%BF%99%E5%AF%B9%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用 Python 下载 SPY 20 年的日收益，拟合正态分布，比较正态分布预测的超过 4 个标准差的天数与实际天数。解释这对风险管理意味着什么。请用简体中文回答。
+```
+
+</details>
+
 ---
 
 ## 相关性
@@ -83,6 +101,15 @@ Var(X) = E[(X − μ)²]，σ_年化 ≈ σ_日 · √252
 - 🧠 心算训练：[hft.md 心算公式](https://hft.md/formulas/mental-math/)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%BB%99%E6%88%91%208%20%E9%81%93%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E9%9D%A2%E8%AF%95%E4%B8%AD%E5%B8%B8%E8%A7%81%E7%9A%84%E6%A6%82%E7%8E%87%E8%84%91%E7%AD%8B%E6%80%A5%E8%BD%AC%E5%BC%AF%EF%BC%88%E9%AA%B0%E5%AD%90%E3%80%81%E7%A1%AC%E5%B8%81%E3%80%81%E6%9C%9F%E6%9C%9B%E5%80%BC%E3%80%81%E6%9D%A1%E4%BB%B6%E6%A6%82%E7%8E%87%EF%BC%89%EF%BC%8C%E7%94%B1%E6%98%93%E5%88%B0%E9%9A%BE%E3%80%82%E4%B8%80%E6%AC%A1%E4%B8%80%E9%81%93%EF%BC%9B%E6%88%91%E5%8D%A1%E4%BD%8F%E6%97%B6%E7%BB%99%E6%8F%90%E7%A4%BA%EF%BC%8C%E7%84%B6%E5%90%8E%E7%BB%99%E5%87%BA%E5%AE%8C%E6%95%B4%E8%A7%A3%E7%AD%94%E5%92%8C%E7%9B%B4%E8%A7%89%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+给我 8 道量化交易面试中常见的概率脑筋急转弯（骰子、硬币、期望值、条件概率），由易到难。一次一道；我卡住时给提示，然后给出完整解答和直觉。请用简体中文回答。
+```
+
+</details>
 
 **下一页：**[📊 统计 →](statistics.md)
 

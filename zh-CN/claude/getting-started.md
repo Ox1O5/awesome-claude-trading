@@ -23,6 +23,15 @@
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E5%AF%BC%E5%B8%88%E3%80%82%E5%9C%A8%E6%95%99%E4%BB%BB%E4%BD%95%E4%B8%9C%E8%A5%BF%E4%B9%8B%E5%89%8D%EF%BC%8C%E5%85%88%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E5%9C%B0%E9%97%AE%E6%88%91%203%20%E4%B8%AA%E5%85%B3%E4%BA%8E%E8%83%8C%E6%99%AF%E7%9A%84%E9%97%AE%E9%A2%98%E3%80%82%E7%84%B6%E5%90%8E%E7%94%A8%E6%88%91%E6%9C%80%E5%85%B3%E5%BF%83%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%AD%E7%9A%84%E4%BE%8B%E5%AD%90%E8%A7%A3%E9%87%8A%E4%BB%80%E4%B9%88%E6%98%AF%E7%B3%BB%E7%BB%9F%E5%8C%96%E4%BA%A4%E6%98%93%EF%BC%8C%E6%9C%80%E5%90%8E%E7%BB%99%E6%88%91%E4%B8%80%E4%B8%AA%205%20%E9%81%93%E9%A2%98%E7%9A%84%E5%B0%8F%E6%B5%8B%E9%AA%8C%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+你是我的量化交易导师。在教任何东西之前，先一次一个地问我 3 个关于背景的问题。然后用我最关心的市场中的例子解释什么是系统化交易，最后给我一个 5 道题的小测验。请用简体中文回答。
+```
+
+</details>
+
 ## 第 2 步：安装 Claude Code
 
 按照 **[Claude Code 官方文档](https://code.claude.com/docs)** 操作（安装方式、系统要求和认证会随时间变化，所以请始终以官方页面为准）。你也可以在网页端和 Claude 桌面应用中使用 Claude Code。
@@ -41,6 +50,15 @@ claude
 或者跳过安装，直接用云端：
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E9%98%85%E8%AF%BB%20CLAUDE.md%E3%80%81README.zh-CN.md%20%E5%92%8C%20zh-CN%2Flearning-map%2FREADME.md%E3%80%82%E6%8B%85%E4%BB%BB%E6%88%91%E7%9A%84%E5%AF%BC%E5%B8%88%E5%B9%B6%E8%BF%90%E8%A1%8C%20%2Flearn%20%E6%B5%81%E7%A8%8B%EF%BC%9A%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E5%9C%B0%E9%97%AE%E6%88%91%E7%9A%84%E6%B0%B4%E5%B9%B3%EF%BC%8C%E7%84%B6%E5%90%8E%E5%92%8C%E6%88%91%E4%B8%80%E8%B5%B7%E5%BC%80%E5%A7%8B%E7%AC%AC%201%20%E9%98%B6%E6%AE%B5%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
+
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+阅读 CLAUDE.md、README.zh-CN.md 和 zh-CN/learning-map/README.md。担任我的导师并运行 /learn 流程：一次一个地问我的水平，然后和我一起开始第 1 阶段。请用简体中文回答。
+```
+
+</details>
 
 ## 第 4 步：开始你自己的研究项目
 

@@ -51,6 +51,15 @@ C − P = S − K·e^(−rT)（欧式期权，无分红）。如果它被打破�
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%94%A8%E4%B8%80%E4%B8%AA%E8%B4%AF%E7%A9%BF%E5%A7%8B%E7%BB%88%E7%9A%84%E4%BE%8B%E5%AD%90%E7%BB%99%E6%88%91%E8%AE%B2%E6%9C%9F%E6%9D%83%E5%B8%8C%E8%85%8A%E5%AD%97%E6%AF%8D%EF%BC%9A%E4%B8%80%E5%8F%AA%20100%20%E7%BE%8E%E5%85%83%E8%82%A1%E7%A5%A8%E7%9A%84%2030%20%E5%A4%A9%E5%B9%B3%E5%80%BC%E7%9C%8B%E6%B6%A8%E6%9C%9F%E6%9D%83%EF%BC%8C%E9%9A%90%E5%90%AB%E6%B3%A2%E5%8A%A8%E7%8E%87%2020%25%E3%80%82%E7%BB%99%E5%87%BA%E8%BF%91%E4%BC%BC%E7%9A%84%20delta%E3%80%81gamma%E3%80%81vega%20%E5%92%8C%20theta%EF%BC%8C%E5%A6%82%E6%9E%9C%E6%98%8E%E5%A4%A9%E8%82%A1%E4%BB%B7%E5%8F%98%E5%8A%A8%205%25%20%E4%B8%8E%E6%A8%AA%E7%9B%98%E4%B8%80%E5%91%A8%E6%88%91%E7%9A%84%E7%9B%88%E4%BA%8F%E5%88%86%E5%88%AB%E5%A6%82%E4%BD%95%EF%BC%8C%E4%BB%A5%E5%8F%8A%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%9F%E6%9D%83%E5%8D%96%E6%96%B9%E6%98%AF%E3%80%8C%E7%A9%BA%E5%A4%B4%20gamma%E3%80%8D%E3%80%82%E7%84%B6%E5%90%8E%E8%80%83%E8%80%83%E6%88%91%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
+<details>
+<summary>📋 复制提示词</summary>
+
+```text
+用一个贯穿始终的例子给我讲期权希腊字母：一只 100 美元股票的 30 天平值看涨期权，隐含波动率 20%。给出近似的 delta、gamma、vega 和 theta，如果明天股价变动 5% 与横盘一周我的盈亏分别如何，以及为什么期权卖方是「空头 gamma」。然后考考我。请用简体中文回答。
+```
+
+</details>
+
 ## 期权相关的 Claude 工具
 
 - quants.md 上的 [trading_skills](https://quants.md/skills/trading-skills/)：让 Claude 担任期权顾问（期权链、价差组合、希腊字母、风险）
